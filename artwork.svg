@@ -19,22 +19,40 @@
     .geo-leader{fill:none;stroke:#D4E3D5;stroke-width:.55;opacity:.7}
     .geo-anchor{fill:#EFF4DE;stroke:#0B1F33;stroke-width:.45}
     .geo-feature{fill:#FFD166;stroke:#0B1F33;stroke-width:1.1}
-    .geo-label{font-family:Arial,Helvetica,sans-serif;font-size:6.8px;font-weight:800;text-anchor:middle;fill:#0B1F33}
-    .geo-brief{font-family:Arial,Helvetica,sans-serif;font-size:5.1px;font-weight:700;text-anchor:middle;fill:#0B1F33}
+    .geo-label{font-family:Arial,Helvetica,sans-serif;font-size:7.6px;font-weight:800;text-anchor:middle;fill:#0B1F33}
+    .geo-brief{font-family:Arial,Helvetica,sans-serif;font-size:5.6px;font-weight:700;text-anchor:middle;fill:#0B1F33}
     .status-label{font-family:Arial,Helvetica,sans-serif;font-size:8.5px;font-weight:700;letter-spacing:.3px}
-    .story-card .status-label{font-size:7.3px;letter-spacing:.05px}
-    .story-card .source-label{font-size:7.2px}
-    .story-card .headline{font-size:13px}
-    .story-card[data-story="04"] .headline,.story-card[data-story="11"] .headline,.story-card[data-story="13"] .headline{font-size:12.5px}
-    .brief-copy{font-size:8.9px}
-    .brief-source{font-size:8px;fill:#40474A}
-    .card-explainer{font-family:Arial,Helvetica,sans-serif;font-size:10.8px;fill:#292F31}
-    .card-source{font-family:Arial,Helvetica,sans-serif;font-size:8.5px;fill:#454F54;letter-spacing:.1px}
+    .story-card .status-label{font-size:7.8px;letter-spacing:.05px}
+    .story-card .source-label{font-size:7.6px}
+    .story-card .headline{font-size:14px}
+    .story-card[data-story="04"] .headline{font-size:12.9px}
+    .story-card[data-story="08"] .headline{font-size:13px}
+    .story-card[data-story="07"] .headline{font-size:13.5px}
+    .story-card[data-story="11"] .headline{font-size:12.8px}
+    .story-card[data-story="13"] .headline{font-size:12.5px}
+    .brief-copy{font-size:9.8px}
+    .brief-source{font-size:8.7px;fill:#40474A}
+    .card-explainer{font-family:Arial,Helvetica,sans-serif;font-size:11.2px;fill:#292F31}
+    .card-source{font-family:Arial,Helvetica,sans-serif;font-size:8.8px;fill:#454F54;letter-spacing:.1px}
     .lead-context{font-family:Arial,Helvetica,sans-serif;font-size:8.7px;fill:#454F54}
     [data-region-strip] text{font-size:8px;letter-spacing:.1px}
     .cardframe,.story-card .cardframe{fill:#FFFFFF}
     [data-timeline] .sans{font-size:10.2px}
-    [data-explainer] .sans{font-size:11px}
+    [data-explainer] .sans{font-size:11.4px}
+    [data-main-card] ~ text.serif,[data-main-card] ~ [data-explainer],[data-main-card] ~ .lead-context{transform:translateY(-6px)}
+    [data-brief-column] > g:nth-of-type(1){transform:translate(0px,29px)}
+    [data-brief-column] > g:nth-of-type(2){transform:translate(0px,48.1px)}
+    [data-brief-column] > g:nth-of-type(3){transform:translate(0px,67.2px)}
+    [data-brief-column] > g:nth-of-type(4){transform:translate(0px,86.3px)}
+    [data-brief-column] > g:nth-of-type(5){transform:translate(0px,105.4px)}
+    [data-brief-column] > g:nth-of-type(6){transform:translate(0px,124.5px)}
+    [data-brief-column] > g:nth-of-type(7){transform:translate(0px,143.6px)}
+    [data-brief-column] > g:nth-of-type(8){transform:translate(0px,162.7px)}
+    [data-brief-column] > g:nth-of-type(9){transform:translate(0px,181.8px)}
+    [data-brief-column] > g:nth-of-type(10){transform:translate(0px,200.9px)}
+    [data-brief-column] > g:nth-of-type(11){transform:translate(0px,220px)}
+    [data-brief] .brief-copy[y="9"]{transform:translateY(.8px)}
+    [data-footer] text{font-size:9.1px}
   </style>
 </defs>
 <rect width="1024" height="1024" fill="#F7F3EB"/>
@@ -87,7 +105,7 @@
 
 <!-- Three lead scenes, drawn for this edition. -->
 <g transform="translate(14 209)" data-region="north-america" data-story="01">
- <rect class="cardframe" data-main-card="01" width="324" height="225"/>
+ <rect class="cardframe" data-main-card="01" width="324" height="219"/>
   <rect x="1" y="1" width="322" height="103" fill="#0F1E2E"/>
   <rect x="218" y="8" width="90" height="19" fill="#9E302C"/><text x="263" y="21" text-anchor="middle" class="sans" font-size="8.7" font-weight="800" letter-spacing=".5" fill="#FFF5D9">PROPOSED</text>
   <path d="M264 36h32l7 7v34h-39z" fill="#F5E9C8" stroke="#63BED0" stroke-width="1.2"/><path d="M296 36v8h7M270 49h25m-25 6h25m-25 6h17" fill="none" stroke="#516C78" stroke-width="1.4"/>
@@ -112,15 +130,13 @@
   <text x="15" y="211" class="lead-context"><tspan font-weight="700" fill="#B71C1C">STATUS</tspan> · Proposed duties, not tariffs already in force.</text>
 </g>
 <g transform="translate(350 209)" data-region="asia" data-story="02">
- <rect class="cardframe" data-main-card="02" width="324" height="225"/>
+ <rect class="cardframe" data-main-card="02" width="324" height="219"/>
   <rect x="1" y="1" width="322" height="103" fill="#0F1E2E"/>
   <path d="M1 77H323" stroke="#54758A" stroke-width="1"/>
   <rect x="16" y="24" width="56" height="52" rx="3" fill="#173A52" stroke="#63BED0" stroke-width="1"/>
   <path d="M12 32h4M12 43h4M12 54h4M72 32h4M72 43h4M72 54h4M30 20v4M43 20v4M56 20v4M30 76v3M43 76v3M56 76v3" stroke="#72B8C6" stroke-width="1.5"/>
   <path d="M25 61h36M28 53h12M48 53h11M29 46h29" stroke="#A8DCE1" stroke-width="1.5"/><text x="44" y="40" text-anchor="middle" class="micro" fill="#FFD36A">AI</text>
-  <path d="M80 78H191M91 33l21 8 20 13 18 1 20 11 18 8" fill="none" stroke="#FF7068" stroke-width="3.6"/>
-  <path d="M180 69l8 6 2-10" fill="#FF7068"/><path d="M109 38v8M130 45v10M150 53v10M170 59v11" stroke="#F58B78" stroke-width="1.2"/>
-  <circle cx="91" cy="33" r="3.5" fill="#FFD166"/><circle cx="112" cy="41" r="3.5" fill="#FFD166"/><circle cx="132" cy="54" r="3.5" fill="#FFD166"/><circle cx="150" cy="55" r="3.5" fill="#FFD166"/><circle cx="170" cy="66" r="3.5" fill="#FFD166"/><circle cx="188" cy="74" r="3.5" fill="#FFD166"/>
+  <g data-narrative="chip-selloff" aria-label="Illustration of chip-market selling, not an intraday data series"><path d="M86 31l26 9 22 14 22 2 28 17" fill="none" stroke="#522F34" stroke-width="12"/><path d="M86 31l26 9 22 14 22 2 28 17" fill="none" stroke="#FF8E71" stroke-width="5" stroke-linejoin="round"/><path d="M171 71l19 8-4-20-4 10z" fill="#FF8E71"/></g>
   <text x="90" y="21" class="sans" font-size="8.5" font-weight="700" fill="#F5E9CC">KOSPI 4,697.51</text>
   <rect x="204" y="17" width="104" height="55" fill="#17334A" stroke="#57AFC1" stroke-width="1"/>
   <text x="256" y="34" text-anchor="middle" class="sans" font-size="8.5" font-weight="800" letter-spacing="1px" fill="#A9DCE2">SEOUL CLOSE</text>
@@ -136,15 +152,19 @@
   <text x="15" y="211" class="lead-context"><tspan font-weight="700" fill="#B71C1C">WHY IT MATTERS</tspan> · Investors question the AI boom.</text>
 </g>
 <g transform="translate(686 209)" data-region="asia" data-story="03">
- <rect class="cardframe" data-main-card="03" width="324" height="225"/>
+ <rect class="cardframe" data-main-card="03" width="324" height="219"/>
   <rect x="1" y="1" width="322" height="103" fill="#0B3B2E"/>
- <circle cx="54" cy="23" r="1.6" fill="#F5E9CC"/><circle cx="101" cy="17" r="1.4" fill="#F5E9CC"/><circle cx="223" cy="30" r="1.5" fill="#F5E9CC"/><circle cx="286" cy="17" r="1.4" fill="#F5E9CC"/>
-  <path d="M0 79q52-18 112 0t112-2 100 1v25H0z" fill="#126171"/><path d="M13 75q63 21 134 2t164-1" fill="none" stroke="#66C8BE" stroke-width="2.2"/>
-  <path d="M55 55h43M77 44v22M77 42l7 12h-14z" fill="#FFD166" stroke="#E7F0D5" stroke-width="1.6"/>
-   <g fill="#20536B" stroke="#88CDD4" stroke-width=".8"><rect x="95" y="34" width="17" height="41"/><rect x="213" y="34" width="13" height="41"/><path d="M103.5 34v41m-8.5-31h17m-17 10h17m-17 10h17M219.5 34v41m-6.5-31h13m-13 10h13m-13 10h13" fill="none"/></g>
-   <path d="M117 41h93v29h-93z" fill="#C6D3CE" stroke="#F0E3B5" stroke-width="2"/>
-  <path d="M124 47h79v17h-79z" fill="#258393"/><path d="M131 51h66v9h-66z" fill="#F2EACB"/>
-  <path d="M130 38V31h20v7M169 38V31h22v7" stroke="#FFD166" stroke-width="2.2"/><circle cx="138" cy="35" r="2.5" fill="#FF7668"/><path d="M214 48h56v21h-56z" fill="#4B8B6B"/><path d="M218 53h48" stroke="#FFD166" stroke-width="2"/>
+ <g data-narrative="tiangong-docking" aria-label="A Shenzhou capsule approaches Tiangong above Earth's curved horizon">
+  <circle cx="70" cy="25" r="1.2" fill="#E8F3CF"/><circle cx="102" cy="18" r="1.4" fill="#E8F3CF"/><circle cx="211" cy="17" r="1" fill="#E8F3CF"/><circle cx="290" cy="17" r="1.4" fill="#E8F3CF"/>
+  <path d="M1 83Q153 46 323 81v23H1z" fill="#166B78"/><path d="M1 83Q153 46 323 81" fill="none" stroke="#77D4CB" stroke-width="2.3"/><path d="M2 91q62-14 110-6l35-6 30 9 54-3 46 10 46-6v15H2z" fill="#258B89"/>
+  <path d="M19 43h19v26H19zM19 56h19M28.5 43v26" fill="#20536B" stroke="#8EDCD6" stroke-width=".8"/>
+  <path d="M38 51h14v10H38z" fill="#B8C9BF" stroke="#F8EBC2" stroke-width="1.2"/><path d="M50 47h21l10 8-10 9H50z" fill="#F3E9D2" stroke="#99BDB9" stroke-width="1.1"/><path d="M54 47h14v17H54z" fill="#BBCAC2"/><circle cx="68" cy="55" r="3.1" fill="#215369" stroke="#7BD3D5" stroke-width="1"/><path d="M81 53h9v5h-9z" fill="#DBB45D"/>
+  <path d="M94 55h17" fill="none" stroke="#FFD166" stroke-width="1.7" stroke-dasharray="3 2"/><path d="M107 51l5 4-5 4" fill="none" stroke="#FFD166" stroke-width="1.7"/>
+  <path d="M126 32v44M196 32v44" stroke="#F3D98F" stroke-width="2"/>
+  <g fill="#174B60" stroke="#9EDBD2" stroke-width=".8"><path d="M115 33h22v43h-22zM185 33h22v43h-22z"/><path d="M126 33v43m-11-32h22m-22 11h22m-22 10h22M196 33v43m-11-32h22m-22 11h22m-22 10h22" fill="none"/></g>
+  <path d="M137 46h45v18h-45l-8-5v-8z" fill="#D4DDCB" stroke="#F7EBC6" stroke-width="1.5"/><path d="M143 49h30v12h-30z" fill="#5D9F9D"/><path d="M149 49v12m8-12v12m8-12v12" stroke="#D7E6C8" stroke-width="1"/><path d="M116 52h13v7h-13zM182 51h11v9h-11z" fill="#D9B45C"/>
+  <path d="M155 45v-9h18v9M159 36v-5h11v5" fill="#E5DAC1" stroke="#A9CBC4" stroke-width="1.1"/><circle cx="163" cy="37" r="2" fill="#EA8161"/>
+ </g>
    <rect x="12" y="8" width="136" height="21" fill="#105143"/><text x="19" y="22" class="micro" fill="#F8EFCE">SHENZHOU-24 · TIANGONG</text>
    <g aria-label="Pakistan flag"><rect x="160" y="8" width="35" height="21" fill="#FFFDF1"/><rect x="166" y="8" width="29" height="21" fill="#006B4F"/><circle cx="179" cy="18.5" r="6.1" fill="#FFFDF1"/><circle cx="181.3" cy="17" r="5.5" fill="#006B4F"/><path d="M184 12.4l.7 2.2h2.3l-1.8 1.3.7 2.1-1.9-1.3-1.8 1.3.7-2.1-1.9-1.3h2.3Z" fill="#FFFDF1"/></g>
   <rect x="220" y="29" width="89" height="48" fill="#082D2A" opacity=".97"/>
@@ -161,7 +181,7 @@
 </g>
 
 <!-- Ten small scenes, with shared frames and semantic report badges. -->
-<g transform="translate(14 441)" class="story-card" data-story="04" data-region="oceania" data-safe-card="card-04">
+<g transform="translate(14 435)" class="story-card" data-story="04" data-region="oceania" data-safe-card="card-04">
  <rect class="cardframe" width="194" height="146" rx="3"/>
  <rect x="1" y="1" width="192" height="50" fill="#0E4A5C"/><path d="M1 39Q39 32 77 40T153 38T193 39v12H1z" fill="#176D78"/><path d="M1 46Q45 41 85 46T160 45T193 46" fill="none" stroke="#89DBD1" stroke-width="2"/>
  <path d="M12 37l17-13 19 4 13-5 19 8-13 12H21z" fill="#63A96E"/><path d="M111 36l13-15 19 2 16 13-8 9h-33z" fill="#4B8B6B"/>
@@ -176,7 +196,7 @@
   <g class="card-explainer" data-explainer="04"><text x="15" y="111">Australia becomes a primary</text><text x="15" y="123">partner under the new pact.</text></g>
   <text x="15" y="134" class="card-source" data-card-source="04">REUTERS</text>
 </g>
-<g transform="translate(216 441)" class="story-card" data-story="05" data-region="africa" data-safe-card="card-05">
+<g transform="translate(216 435)" class="story-card" data-story="05" data-region="africa" data-safe-card="card-05">
  <rect class="cardframe" width="194" height="146" rx="3"/><rect x="1" y="1" width="192" height="50" fill="#4A1515"/>
   <circle cx="156" cy="14" r="9" fill="#FFD166"/><path d="M125 31q-4-9 5-13-1-8 8-12 3 11 7 12-1 6-7 12M149 36q-2-8 7-12-1-8 8-11 3 11 6 12-1 6-8 11" fill="#FF623F"/><path d="M132 25q-3-5 1-8 2 4 4 5m25 7q-2-4 2-7 2 4 3 5" fill="#FFD166"/>
   <path d="M4 38h186v13H4z" fill="#4B4D4C"/><path d="M0 37h41l7-12h39l8 12h80l5 6H0z" fill="#46535A"/><path d="M26 32h19M56 28h24M134 34h16" stroke="#E7E0D5" stroke-width="2"/><circle cx="29" cy="39" r="4" fill="#222F37"/><circle cx="68" cy="39" r="4" fill="#222F37"/><circle cx="155" cy="39" r="4" fill="#222F37"/><path d="M7 29l10-7 10 7m99 3h20m-8-6 8 6-8 6" fill="none" stroke="#A7493E" stroke-width="1.7"/>
@@ -191,7 +211,7 @@
   <g class="card-explainer" data-explainer="05"><text x="15" y="111">Fuel tanker crashes and burns</text><text x="15" y="123">on the capital's ring road.</text></g>
   <text x="15" y="134" class="card-source" data-card-source="05">AP · OFFICIALS' TALLY</text>
 </g>
-<g transform="translate(418 441)" class="story-card" data-story="06" data-region="asia" data-safe-card="card-06">
+<g transform="translate(418 435)" class="story-card" data-story="06" data-region="asia" data-safe-card="card-06">
  <rect class="cardframe" width="194" height="146" rx="3"/><rect x="1" y="1" width="192" height="50" fill="#0E4A5C"/>
  <path d="M1 22l28-18h53l22 17-26 5-20-7-27 8z" fill="#71A987"/><path d="M1 27l26-8 19 6 14-5 21 7 21-5 25 8 25-6 41 11v15H1z" fill="#4B8B6B"/>
  <path d="M1 35q28-8 54 0t52 0 43 1 43 0v15H1z" fill="#23889A"/><path d="M1 42q32-6 62 0t61 0 69 0" fill="none" stroke="#B3E5DB" stroke-width="2"/>
@@ -206,7 +226,7 @@
    <g class="card-explainer" data-explainer="06"><text x="15" y="111">Flood began earlier in the week;</text><text x="15" y="123">Wednesday's new rescue tally.</text></g>
    <text x="15" y="134" class="card-source" data-card-source="06">AP · WEST JAVA, INDONESIA</text>
 </g>
-<g transform="translate(620 441)" class="story-card" data-story="07" data-region="middle-east" data-safe-card="card-07">
+<g transform="translate(620 435)" class="story-card" data-story="07" data-region="middle-east" data-safe-card="card-07">
  <rect class="cardframe" width="194" height="146" rx="3"/><rect x="1" y="1" width="192" height="50" fill="#0F1E2E"/>
  <circle cx="29" cy="24" r="12" fill="#167A83"/><circle cx="29" cy="24" r="7" fill="none" stroke="#8DDED1" stroke-width="1.6"/><circle cx="29" cy="24" r="2.5" fill="#FFD166"/>
  <path d="M29 24L65 9M29 24L64 37" stroke="#83D4D5" stroke-width="1.4" stroke-dasharray="3 2"/>
@@ -222,14 +242,14 @@
   <g class="card-explainer" data-explainer="07"><text x="15" y="111">After Tuesday's Hodeidah strike,</text><text x="15" y="123">coalition reports interceptions.</text></g>
   <text x="15" y="134" class="card-source" data-card-source="07">AL JAZEERA · COALITION SAYS</text>
 </g>
-<g transform="translate(822 441)" class="story-card" data-story="08" data-region="middle-east" data-safe-card="card-08">
+<g transform="translate(822 435)" class="story-card" data-story="08" data-region="middle-east" data-safe-card="card-08">
  <rect class="cardframe" width="188" height="146" rx="3"/><rect x="1" y="1" width="186" height="50" fill="#4A1515"/>
  <circle cx="157" cy="11" r="8" fill="#FFD166"/><path d="M1 43l22-13 12 5 16-20 13 18 20-15 17 23 14-9 21 9 11-11 20 9v12H1z" fill="#79817A"/>
  <path d="M25 20h19v23H25zM51 24h18v19H51zM107 18h23v25h-23z" fill="#A5AB9A"/><path d="M34 24v5m26-1v5m57-9v6" stroke="#E6D9C8" stroke-width="2"/>
   <path d="M7 43h174" stroke="#FF7668" stroke-width="2"/><path d="M87 11c-2 7-1 10 3 13 4-3 4-7 2-12M96 15l5 4-6 3" fill="#FF623F"/>
   <path d="M15 47h34m108 0h19" stroke="#FFF2D4" stroke-width="1.3"/><path d="M158 34l6-5 6 5" fill="none" stroke="#FFD166" stroke-width="1.2"/>
   <rect x="12" y="4" width="164" height="13" fill="#351312"/><text x="18" y="13" class="banner">SHAATI CAMP · GAZA</text>
-  <text x="15" y="45" class="stamp display-stamp" data-story-callout="GAZA" font-size="24">GAZA</text>
+   <g data-story-callout="GAZA STRIKE"><text x="15" y="31" class="stamp display-stamp" font-size="18">GAZA</text><text x="15" y="47" class="stamp display-stamp" font-size="18">STRIKE</text></g>
   <circle cx="23" cy="60" r="8" class="number" fill="#A94A42"/><text x="23" y="62.5" text-anchor="middle" class="number">08</text>
   <rect x="122" y="33" width="54" height="15" class="status-reported" data-epistemic-badge="REPORTED"/><text x="149" y="43" text-anchor="middle" class="status-label">REPORTED</text>
   <text x="36" y="62" class="source-label">MIDDLE EAST · CONFLICT</text>
@@ -238,7 +258,7 @@
   <text x="15" y="134" class="card-source" data-card-source="08">REUTERS · SHAATI CAMP, GAZA</text>
 </g>
 
-<g transform="translate(14 593)" class="story-card" data-story="09" data-region="africa" data-safe-card="card-09">
+<g transform="translate(14 587)" class="story-card" data-story="09" data-region="africa" data-safe-card="card-09">
  <rect class="cardframe" width="194" height="146" rx="3"/><rect x="1" y="1" width="192" height="50" fill="#4A1515"/>
  <circle cx="153" cy="13" r="10" fill="#FFD166"/><path d="M1 39l21-7 14 3 17-11 18 10 20-7 15 9 23-13 20 10 20-7 18 8v16H1z" fill="#638468"/>
  <path d="M40 41V25h18v16M63 41V30h13v11M109 41V27h20v14" fill="#B1804E"/><path d="M43 29h12m-12 5h12m60-3h13" stroke="#FFF2D4" stroke-width="1.5"/>
@@ -253,7 +273,7 @@
    <g class="card-explainer" data-explainer="09"><text x="15" y="111">Rights group cites drone attacks</text><text x="15" y="123">across southeastern Sudan.</text></g>
    <text x="15" y="134" class="card-source" data-card-source="09">REUTERS · RIGHTS GROUP</text>
 </g>
-<g transform="translate(216 593)" class="story-card" data-story="10" data-region="europe" data-safe-card="card-10">
+<g transform="translate(216 587)" class="story-card" data-story="10" data-region="europe" data-safe-card="card-10">
  <rect class="cardframe" width="194" height="146" rx="3"/><rect x="1" y="1" width="192" height="50" fill="#1E242B"/>
  <path d="M5 35l23-18 22 18v15H5z" fill="#C17D4F"/><path d="M10 37h35v13H10z" fill="#D1AD72"/><path d="M59 40l15-17 17 17v10H59zM139 39l15-15 16 15v11h-31z" fill="#92805C"/>
  <path d="M17 42h5v8h-5m55-8h7v8h-7m51-13h31v19h-31z" fill="#F4F0E7" stroke="#8D8373" stroke-width="1"/><path d="M124 39h18m-18 5h13m-13 5h16" stroke="#6D7C83" stroke-width="1"/>
@@ -267,7 +287,7 @@
  <g class="card-explainer" data-explainer="10"><text x="15" y="111">OFGEM sets a higher cap;</text><text x="15" y="123">new bills apply in January.</text></g>
  <text x="15" y="134" class="card-source" data-card-source="10">OFGEM · REUTERS</text>
 </g>
-<g transform="translate(418 593)" class="story-card" data-story="11" data-region="north-america" data-safe-card="card-11">
+<g transform="translate(418 587)" class="story-card" data-story="11" data-region="north-america" data-safe-card="card-11">
  <rect class="cardframe" width="194" height="146" rx="3"/><rect x="1" y="1" width="192" height="50" fill="#1E242B"/>
  <circle cx="158" cy="12" r="9" fill="#FFD166"/><path d="M1 37h27l5-15h11l6 15h17V27h9v10h34l6-13h12l6 13h55v14H1z" fill="#53716C"/>
  <path d="M9 37q20-15 40 1t42 0 43 0 58-2v14H9z" fill="#126477"/><path d="M5 40q17-11 36 0t39 0 41 0 72 0" fill="none" stroke="#8DD6D7" stroke-width="2"/>
@@ -281,7 +301,7 @@
  <g class="card-explainer" data-explainer="11"><text x="15" y="111">Coastal flooding is forecast</text><text x="15" y="123">during holiday high tides.</text></g>
  <text x="15" y="134" class="card-source" data-card-source="11">BBC · NWS FORECAST</text>
 </g>
-<g transform="translate(620 593)" class="story-card" data-story="12" data-region="oceania" data-safe-card="card-12">
+<g transform="translate(620 587)" class="story-card" data-story="12" data-region="oceania" data-safe-card="card-12">
  <rect class="cardframe" width="194" height="146" rx="3"/><rect x="1" y="1" width="192" height="50" fill="#0E1E32"/>
  <path d="M1 45h192v6H1z" fill="#173A52"/>
  <rect x="28" y="18" width="29" height="30" rx="3" fill="#364F68" stroke="#89D7E2" stroke-width="1.2"/><rect x="32" y="21" width="21" height="20" fill="#F3EDDC"/>
@@ -297,13 +317,13 @@
  <g class="card-explainer" data-explainer="12"><text x="15" y="111">Tech giants face potentially</text><text x="15" y="123">multibillion-dollar penalties.</text></g>
  <text x="15" y="134" class="card-source" data-card-source="12">AP · CANBERRA</text>
 </g>
-<g transform="translate(822 593)" class="story-card" data-story="13" data-region="latin-america" data-safe-card="card-13">
+<g transform="translate(822 587)" class="story-card" data-story="13" data-region="latin-america" data-safe-card="card-13">
  <rect class="cardframe" width="188" height="146" rx="3"/><rect x="1" y="1" width="186" height="50" fill="#0B3B2E"/>
  <circle cx="166" cy="12" r="8" fill="#FFD166"/><path d="M1 37l17-23 17 23 17-30 18 30 17-18 15 18 15-29 16 29 17-19 17 19v14H1z" fill="#4B8B6B"/><path d="M1 45q32-8 60 0t60 0 66 0v6H1z" fill="#126477"/>
  <path d="M12 40h35l-4 7H17z" fill="#654D3A"/><path d="M26 36v-10m0 0 9 3" stroke="#F2DCA9" stroke-width="1.7"/><circle cx="23" cy="36" r="2" fill="#FFD166"/><circle cx="31" cy="36" r="2" fill="#FF9A64"/>
  <path d="M78 22l8 4 7-2 6 7-9 5-8-4z" fill="#D9B86A"/><path d="M83 35v10m7-10v10" stroke="#F2E6BF" stroke-width="2"/><path d="M120 35v-9m0 0 8 2-8 3" stroke="#FFD166" stroke-width="1.5"/><path d="M146 29l10-5 8 4" fill="none" stroke="#F3BD71" stroke-width="2"/>
  <rect x="12" y="4" width="164" height="13" rx="1" fill="#072D25"/><text x="18" y="13" class="banner">SAAMAKA · AMAZON FOREST</text>
- <text x="15" y="45" class="stamp display-stamp" data-story-callout="FOREST">FOREST</text>
+  <g data-story-callout="FOREST GUARD"><text x="15" y="31" class="stamp display-stamp" font-size="18">FOREST</text><text x="15" y="47" class="stamp display-stamp" font-size="18">GUARD</text></g>
  <circle cx="20" cy="60" r="8" class="number" fill="#145A32"/><text x="20" y="62.5" text-anchor="middle" class="number">13</text>
  <rect x="121" y="33" width="55" height="15" class="status-reported" data-epistemic-badge="REPORTED"/><text x="148.5" y="43" text-anchor="middle" class="status-label">REPORTED</text>
  <text x="33" y="62" class="source-label">LATIN AMERICA · FOREST</text>
@@ -313,8 +333,8 @@
 </g>
 
 <!-- Atlas and compact dispatches. -->
-<path d="M14 738H1010" class="rule"/>
-<g transform="translate(14 746)" data-atlas-map="equirectangular">
+<path d="M14 732H1010" class="rule"/>
+<g transform="translate(14 734)" data-atlas-map="equirectangular">
  <text x="1" y="12" class="micro navy">WHERE THE DAY LANDED</text>
   <rect x="0" y="20" width="272" height="177" fill="#0B1F33" stroke="#315064"/>
   <path d="M8 91H264M136 28V141" stroke="#456B7B" stroke-width=".4" stroke-dasharray="2 3"/>
@@ -393,7 +413,7 @@
   <text x="0" y="212" class="sans muted" font-size="8.8" data-map-caption="brief-count">13 scenes · 31 briefs · labels linked to sites</text>
 </g>
 
-<g transform="translate(306 746)" data-brief-column="1">
+<g transform="translate(306 734)" data-brief-column="1">
  <text x="0" y="12" class="micro navy">31 MORE REPORTS · 14–24</text><path d="M0 18H224" class="rule"/>
  <g transform="translate(0 29)" data-brief="14" data-region="north-america"><rect y="-7" width="13" height="8.5" fill="#355F88"/><text x="6.5" y="-.6" class="brief-id">14</text><text x="18" class="brief-copy" data-brief-copy="14"><tspan font-weight="700">Wall Street:</tspan> Dow +0.3%;</text><text x="18" y="9" class="brief-copy">Nasdaq falls 0.6%. <tspan class="brief-source" data-source="AP">AP</tspan></text></g>
  <g transform="translate(0 46.8)" data-brief="15" data-region="north-america"><rect y="-7" width="13" height="8.5" fill="#355F88"/><text x="6.5" y="-.6" class="brief-id">15</text><text x="18" class="brief-copy" data-brief-copy="15"><tspan font-weight="700">Trump portfolios:</tspan> records show</text><text x="18" y="9" class="brief-copy">44 Nvidia trades in 2026. <tspan class="brief-source" data-source="BBC">BBC</tspan></text></g>
@@ -407,7 +427,7 @@
  <g transform="translate(0 189.2)" data-brief="23" data-region="middle-east"><rect y="-7" width="13" height="8.5" fill="#A94A42"/><text x="6.5" y="-.6" class="brief-id">23</text><text x="18" class="brief-copy" data-brief-copy="23"><tspan font-weight="700">Iran:</tspan> officials say the country</text><text x="18" y="9" class="brief-copy">can endure a US blockade. <tspan class="brief-source" data-source="Reuters">Reuters</tspan></text></g>
  <g transform="translate(0 207)" data-brief="24" data-region="world"><rect y="-7" width="13" height="8.5" fill="#59656F"/><text x="6.5" y="-.6" class="brief-id">24</text><text x="18" class="brief-copy" data-brief-copy="24"><tspan font-weight="700">Oil rises</tspan> on supply fears;</text><rect x="183" y="-7" width="39" height="8.5" fill="#784212"/><text x="202.5" y="-.6" class="brief-status">CLAIM</text><text x="18" y="9" class="brief-copy">Houthi attack claims cited. <tspan class="brief-source" data-source="Reuters">Reuters</tspan></text></g>
 </g>
-<g transform="translate(546 746)" data-brief-column="2">
+<g transform="translate(546 734)" data-brief-column="2">
  <text x="0" y="12" class="micro navy">POLITICS &amp; ECONOMY · 25–34</text><path d="M0 18H224" class="rule"/>
  <g transform="translate(0 29)" data-brief="25" data-region="world"><rect y="-7" width="13" height="8.5" fill="#59656F"/><text x="6.5" y="-.6" class="brief-id">25</text><text x="18" class="brief-copy" data-brief-copy="25"><tspan font-weight="700">Gold:</tspan> price hovers near</text><text x="18" y="9" class="brief-copy">a more-than-one-year low. <tspan class="brief-source" data-source="Reuters">Reuters</tspan></text></g>
  <g transform="translate(0 46.8)" data-brief="26" data-region="africa"><rect y="-7" width="13" height="8.5" fill="#806027"/><text x="6.5" y="-.6" class="brief-id">26</text><text x="18" class="brief-copy" data-brief-copy="26"><tspan font-weight="700">Madagascar:</tspan> lawmakers remove</text><text x="18" y="9" class="brief-copy">Assembly speaker. <tspan class="brief-source" data-source="Bloomberg">Bloomberg / FDD</tspan></text></g>
@@ -420,7 +440,7 @@
  <g transform="translate(0 171.4)" data-brief="33" data-region="africa"><rect y="-7" width="13" height="8.5" fill="#806027"/><text x="6.5" y="-.6" class="brief-id">33</text><text x="18" class="brief-copy" data-brief-copy="33"><tspan font-weight="700">Nigeria:</tspan> $220m meth seized;</text><text x="18" y="9" class="brief-copy">five Mexican suspects held. <tspan class="brief-source" data-source="AP">AP</tspan></text></g>
  <g transform="translate(0 189.2)" data-brief="34" data-region="africa"><rect y="-7" width="13" height="8.5" fill="#806027"/><text x="6.5" y="-.6" class="brief-id">34</text><text x="18" class="brief-copy" data-brief-copy="34"><tspan font-weight="700">South Africa:</tspan> court sets aside</text><text x="18" y="9" class="brief-copy">the Phala Phala report. <tspan class="brief-source" data-source="AP">AP</tspan></text></g>
 </g>
-<g transform="translate(786 746)" data-brief-column="3">
+<g transform="translate(786 734)" data-brief-column="3">
  <text x="0" y="12" class="micro navy">WORLD &amp; SOCIETY · 35–44</text><path d="M0 18H224" class="rule"/>
  <g transform="translate(0 29)" data-brief="35" data-region="europe"><rect y="-7" width="13" height="8.5" fill="#345C86"/><text x="6.5" y="-.6" class="brief-id">35</text><text x="18" class="brief-copy" data-brief-copy="35"><tspan font-weight="700">Vatican:</tspan> Pope launches</text><text x="18" y="9" class="brief-copy">a prison-ministry initiative. <tspan class="brief-source" data-source="AP">AP</tspan></text></g>
  <g transform="translate(0 46.8)" data-brief="36" data-region="world"><rect y="-7" width="13" height="8.5" fill="#59656F"/><text x="6.5" y="-.6" class="brief-id">36</text><text x="18" class="brief-copy" data-brief-copy="36"><tspan font-weight="700">Land mines:</tspan> casualties reach</text><text x="18" y="9" class="brief-copy">a five-year high, monitor says. <tspan class="brief-source" data-source="AP">AP</tspan></text></g>

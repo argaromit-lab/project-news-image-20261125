@@ -1,7 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
 <defs>
-  <pattern id="grain" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".45" fill="#344054" opacity=".10"/><circle cx="9" cy="8" r=".35" fill="#9C4D36" opacity=".09"/></pattern>
-  <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#FBF8F0"/><stop offset="1" stop-color="#F2EDE2"/></linearGradient>
   <style>
     .serif{font-family:Georgia,'Times New Roman',serif}.sans{font-family:Arial,Helvetica,sans-serif}.cond{font-family:'Arial Narrow',Arial,sans-serif}
     .ink{fill:#161A1D}.muted{fill:#4F5456}.red{fill:#B71C1C}.navy{fill:#142136}.teal{fill:#004D40}.gold{fill:#7A4F12}
@@ -30,60 +28,70 @@
     .story-card[data-story="04"] .headline,.story-card[data-story="11"] .headline,.story-card[data-story="13"] .headline{font-size:12.5px}
     .brief-copy{font-size:8.9px}
     .brief-source{font-size:8px;fill:#40474A}
+    .card-explainer{font-family:Arial,Helvetica,sans-serif;font-size:10.8px;fill:#292F31}
+    .card-source{font-family:Arial,Helvetica,sans-serif;font-size:8.5px;fill:#454F54;letter-spacing:.1px}
+    .lead-context{font-family:Arial,Helvetica,sans-serif;font-size:8.7px;fill:#454F54}
+    [data-region-strip] text{font-size:8px;letter-spacing:.1px}
+    .cardframe,.story-card .cardframe{fill:#FFFFFF}
+    [data-timeline] .sans{font-size:10.2px}
+    [data-explainer] .sans{font-size:11px}
   </style>
 </defs>
-<rect width="1024" height="1024" fill="url(#paper)"/>
-<rect width="1024" height="1024" fill="url(#grain)"/>
-<rect x="0" y="0" width="1024" height="33" fill="#142136"/>
+<rect width="1024" height="1024" fill="#F7F3EB"/>
+<rect x="0" y="0" width="1024" height="26" fill="#142136"/>
 <path d="M14 7h5v19h-5zM22 7h2v19h-2z" fill="#B71C1C"/>
 <text x="31" y="23" class="sans" font-size="10" font-weight="700" letter-spacing=".9" fill="#F6E8CC">THE DAILY ATLAS</text>
 <text x="1007" y="22" text-anchor="end" class="sans" font-size="9.5" font-weight="700" letter-spacing=".45" fill="#E9D4AE">44 STORIES · 8 REGIONS · SIX CONTINENTS</text>
 
-<text x="512" y="91" text-anchor="middle" class="serif ink" font-size="56" font-weight="700" letter-spacing="-2.2">Wednesday 25 November 2026</text>
-<path d="M14 101H1010M14 105H1010" stroke="#142136" stroke-width="1"/>
-<text x="512" y="125" text-anchor="middle" class="serif red" font-size="17" font-style="italic">Tariffs unsettle markets · a first Pakistani crew member reaches Tiangong · crises cross six continents</text>
+<text x="512" y="82" text-anchor="middle" class="serif ink" font-size="56" font-weight="700" letter-spacing="-2.2">Wednesday 25 November 2026</text>
+<path d="M14 94H1010M14 98H1010" stroke="#142136" stroke-width="1"/>
+<text x="512" y="112" text-anchor="middle" class="serif red" font-size="15" font-style="italic">Tariffs unsettle markets · a first Pakistani crew member reaches Tiangong · crises cross six continents</text>
 
-<rect x="14" y="139" width="996" height="23" fill="#ECE5DA"/>
-<rect x="14" y="139" width="249" height="23" fill="#355F88"/><text x="138" y="154" text-anchor="middle" class="micro" fill="white">N. AMERICA · 12</text>
-<rect x="263" y="139" width="68" height="23" fill="#AB5633"/><text x="297" y="154" text-anchor="middle" font-family="Arial" font-size="6.3" font-weight="700" fill="white">LATIN 3</text>
-<rect x="331" y="139" width="158" height="23" fill="#345C86"/><text x="410" y="154" text-anchor="middle" class="micro" fill="white">EUROPE · 8</text>
-<rect x="489" y="139" width="68" height="23" fill="#A94A42"/><text x="523" y="154" text-anchor="middle" font-family="Arial" font-size="6.2" font-weight="700" fill="white">M. EAST 3</text>
-<rect x="557" y="139" width="180" height="23" fill="#96723F"/><text x="647" y="154" text-anchor="middle" class="micro" fill="white">AFRICA · 7</text>
-<rect x="737" y="139" width="112" height="23" fill="#004D40"/><text x="793" y="154" text-anchor="middle" class="micro" fill="white">ASIA · 4</text>
-<rect x="849" y="139" width="68" height="23" fill="#527A64"/><text x="883" y="154" text-anchor="middle" font-family="Arial" font-size="6.3" font-weight="700" fill="white">OCE. 3</text>
-<rect x="917" y="139" width="93" height="23" fill="#66717A"/><text x="963" y="154" text-anchor="middle" class="micro" fill="white">WORLD · 4</text>
+<g data-region-strip="eight">
+<rect x="14" y="189" width="996" height="14" fill="#ECE5DA"/>
+<rect x="14" y="189" width="249" height="14" fill="#355F88"/><text x="138" y="199" text-anchor="middle" class="micro" fill="white">N. AMERICA · 12</text>
+<rect x="263" y="189" width="68" height="14" fill="#AB5633"/><text x="297" y="199" text-anchor="middle" font-family="Arial" font-weight="700" fill="white">LATIN 3</text>
+<rect x="331" y="189" width="158" height="14" fill="#345C86"/><text x="410" y="199" text-anchor="middle" class="micro" fill="white">EUROPE · 8</text>
+<rect x="489" y="189" width="68" height="14" fill="#A94A42"/><text x="523" y="199" text-anchor="middle" font-family="Arial" font-weight="700" fill="white">M. EAST 3</text>
+<rect x="557" y="189" width="180" height="14" fill="#96723F"/><text x="647" y="199" text-anchor="middle" class="micro" fill="white">AFRICA · 7</text>
+<rect x="737" y="189" width="112" height="14" fill="#004D40"/><text x="793" y="199" text-anchor="middle" class="micro" fill="white">ASIA · 4</text>
+<rect x="849" y="189" width="68" height="14" fill="#527A64"/><text x="883" y="199" text-anchor="middle" font-family="Arial" font-weight="700" fill="white">OCE. 3</text>
+<rect x="917" y="189" width="93" height="14" fill="#66717A"/><text x="963" y="199" text-anchor="middle" class="micro" fill="white">WORLD · 4</text>
+</g>
 
 <!-- Six numbers: an index to the day's clearest signals. -->
-<g transform="translate(14 170)" data-summary="six">
-  <rect width="996" height="62" fill="#FCFAF5" stroke="#C8C0B0"/>
- <path d="M166 0v62M332 0v62M498 0v62M664 0v62M830 0v62" class="rule"/>
- <text x="13" y="30" class="serif red" font-size="27" font-weight="700">14</text><text x="13" y="47" class="sans muted" font-size="9.5">trade partners in US tariff plan</text>
- <text x="178" y="30" class="serif red" font-size="27" font-weight="700">−6.2%</text><text x="178" y="47" class="sans muted" font-size="9.5">KOSPI · Seoul close</text>
-  <text x="344" y="30" class="serif ink" font-size="25" font-weight="700">1st</text><text x="344" y="47" class="sans muted" font-size="9.5">Pakistani on Tiangong crew</text>
- <text x="510" y="30" class="serif red" font-size="27" font-weight="700">31</text><text x="510" y="47" class="sans muted" font-size="9.5">killed in Cairo tanker fire</text>
- <text x="676" y="30" class="serif gold" font-size="27" font-weight="700">9 / 17</text><text x="676" y="47" class="sans muted" font-size="9.5">dead / believed trapped · Java</text>
-  <text x="842" y="30" class="serif teal" font-size="27" font-weight="700">+26%</text><text x="842" y="47" class="sans muted" font-size="9.5">UK energy cap · January</text>
+<g transform="translate(14 120)" data-summary="six">
+  <rect width="996" height="39" fill="#FCFAF5" stroke="#C8C0B0"/>
+ <path d="M166 0v39M332 0v39M498 0v39M664 0v39M830 0v39" class="rule"/>
+ <text x="13" y="23" class="serif red" font-size="25" font-weight="700">14</text><text x="13" y="34" class="sans muted" font-size="8.8">trade partners in US tariff plan</text>
+ <text x="178" y="23" class="serif red" font-size="25" font-weight="700">−6.2%</text><text x="178" y="34" class="sans muted" font-size="8.8">KOSPI · Seoul close</text>
+  <text x="344" y="23" class="serif ink" font-size="25" font-weight="700">1st</text><text x="344" y="34" class="sans muted" font-size="8.8">Pakistani on Tiangong crew</text>
+ <text x="510" y="23" class="serif red" font-size="25" font-weight="700">31</text><text x="510" y="34" class="sans muted" font-size="8.8">killed in Cairo tanker fire</text>
+ <text x="676" y="23" class="serif gold" font-size="25" font-weight="700">9 / 17</text><text x="676" y="34" class="sans muted" font-size="8.8">dead / believed trapped · Java</text>
+  <text x="842" y="23" class="serif teal" font-size="25" font-weight="700">+26%</text><text x="842" y="34" class="sans muted" font-size="8.8">UK energy cap · January</text>
 </g>
 
 <!-- Publication times from the dated source ledger; not inferred event times. -->
 <g data-timeline="reports">
-<rect x="14" y="239" width="996" height="25" fill="#142136"/>
-<rect x="14" y="239" width="4" height="25" fill="#B71C1C"/>
-<text x="25" y="256" class="micro" fill="#F1D79D">THE DAY IN UTC</text>
-<text x="135" y="256" class="sans" font-size="9.3" fill="#F8F2ED"><tspan font-weight="700">02:47</tspan> Huawei verdict</text>
-<text x="266" y="256" class="sans" font-size="9.3" fill="#F8F2ED"><tspan font-weight="700">09:27</tspan> safety law</text>
-<text x="377" y="256" class="sans" font-size="9.3" fill="#F8F2ED"><tspan font-weight="700">10:40</tspan> Sudan</text>
-<text x="476" y="256" class="sans" font-size="9.3" fill="#F8F2ED"><tspan font-weight="700">14:39</tspan> Canaries</text>
-<text x="587" y="256" class="sans" font-size="9.3" fill="#F8F2ED"><tspan font-weight="700">18:50</tspan> Venezuela</text>
-<text x="714" y="256" class="sans" font-size="9.3" fill="#F8F2ED"><tspan font-weight="700">20:15</tspan> famine monitor</text>
-<text x="860" y="256" class="sans" font-size="9.3" fill="#F8F2ED"><tspan font-weight="700">23:29</tspan> football</text>
+<rect x="14" y="165" width="996" height="19" fill="#142136"/>
+<rect x="14" y="165" width="4" height="19" fill="#B71C1C"/>
+<text x="25" y="178" class="micro" fill="#F1D79D">THE DAY IN UTC</text>
+<text x="135" y="178" class="sans" font-size="9.3" fill="#F8F2ED"><tspan font-weight="700">02:47</tspan> Huawei verdict</text>
+<text x="266" y="178" class="sans" font-size="9.3" fill="#F8F2ED"><tspan font-weight="700">09:27</tspan> safety law</text>
+<text x="377" y="178" class="sans" font-size="9.3" fill="#F8F2ED"><tspan font-weight="700">10:40</tspan> Sudan</text>
+<text x="476" y="178" class="sans" font-size="9.3" fill="#F8F2ED"><tspan font-weight="700">14:39</tspan> Canaries</text>
+<text x="587" y="178" class="sans" font-size="9.3" fill="#F8F2ED"><tspan font-weight="700">18:50</tspan> Venezuela</text>
+<text x="714" y="178" class="sans" font-size="9.3" fill="#F8F2ED"><tspan font-weight="700">20:15</tspan> famine monitor</text>
+<text x="860" y="178" class="sans" font-size="9.3" fill="#F8F2ED"><tspan font-weight="700">23:29</tspan> football</text>
 </g>
 
 <!-- Three lead scenes, drawn for this edition. -->
-<g transform="translate(14 274)">
- <rect class="cardframe" data-main-card="01" width="324" height="219"/>
+<g transform="translate(14 209)" data-region="north-america" data-story="01">
+ <rect class="cardframe" data-main-card="01" width="324" height="225"/>
   <rect x="1" y="1" width="322" height="103" fill="#0F1E2E"/>
-  <circle cx="277" cy="26" r="13" fill="#FFD36A"/>
+  <rect x="218" y="8" width="90" height="19" fill="#9E302C"/><text x="263" y="21" text-anchor="middle" class="sans" font-size="8.7" font-weight="800" letter-spacing=".5" fill="#FFF5D9">PROPOSED</text>
+  <path d="M264 36h32l7 7v34h-39z" fill="#F5E9C8" stroke="#63BED0" stroke-width="1.2"/><path d="M296 36v8h7M270 49h25m-25 6h25m-25 6h17" fill="none" stroke="#516C78" stroke-width="1.4"/>
+  <text x="283" y="74" text-anchor="middle" class="sans" font-size="10" font-weight="800" fill="#9E302C">US</text>
   <path d="M0 70h324v34H0z" fill="#163953"/>
   <path d="M0 87q53-8 105 0t106 0 113 0" fill="none" stroke="#58BDCB" stroke-width="2.2"/>
  <path d="M19 65h248l-24 20H38z" fill="#263544"/>
@@ -91,19 +99,20 @@
   <path d="M51 50h28v5H51zM86 43h30v6H86zM124 48h30v5h-30zM162 39h33v6h-33zM203 46h32v5h-32z" fill="#FFD166"/>
   <path d="M28 51V32h28M53 32v19M28 35h25M72 47V36M210 46V34" fill="none" stroke="#80CBDA" stroke-width="1.7"/>
   <path d="M0 91q52-8 105 0t106 0 113 0" fill="none" stroke="#58BDCB" stroke-width="2"/>
-  <rect x="12" y="8" width="144" height="19" rx="1" fill="#0B1F33"/><text x="18" y="21" class="sans" font-size="8.6" font-weight="800" letter-spacing=".35px" fill="#FFF2D2">WASHINGTON · 14 TARIFF TARGETS</text>
+  <rect x="12" y="8" width="190" height="19" rx="1" fill="#0B1F33"/><text x="18" y="21" class="sans" font-size="8.6" font-weight="800" letter-spacing=".35px" fill="#FFF2D2">EXCESS FACTORY CAPACITY PROBE</text>
   <rect x="12" y="61" width="195" height="24" rx="1" fill="#0B1F33" opacity=".97"/><text x="19" y="82" class="display-stamp" data-story-callout="14 PARTNERS" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="900" letter-spacing=".3px" fill="#FFF5D9"><tspan font-size="34" fill="#FFD36A">14</tspan><tspan dx="5" font-size="20">PARTNERS</tspan></text>
   <rect x="1" y="86" width="322" height="18" fill="#A93C35"/><text x="16" y="99" class="micro" fill="white">WASHINGTON · TRADE POLICY</text>
   <circle cx="23" cy="116" r="9" fill="#355F88"/><text x="23" y="120" text-anchor="middle" class="sans" font-size="9" font-weight="700" fill="white">01</text>
   <rect x="202" y="87" width="110" height="15" class="status-officials" data-epistemic-badge="OFFICIALS"/><text x="257" y="97" text-anchor="middle" class="status-label">OFFICIALS</text>
   <text x="40" y="118" class="sans" font-size="8.2" font-weight="700" letter-spacing=".25px" fill="#47535A">WASHINGTON · REUTERS</text>
-  <text x="15" y="146" class="serif ink" font-size="20" font-weight="700">Washington proposes new</text>
-  <text x="15" y="169" class="serif ink" font-size="20" font-weight="700">tariffs on 14 economies</text>
-  <text x="15" y="188" class="sans muted" font-size="11">A fresh US probe targets excess industrial capacity;</text>
-  <text x="15" y="203" class="sans muted" font-size="11">the duties are proposed, not yet in force.</text>
+  <text x="15" y="145" class="serif ink" font-size="20" font-weight="700">Washington proposes new</text>
+  <text x="15" y="166" class="serif ink" font-size="20" font-weight="700">tariffs on 14 economies</text>
+  <g data-explainer="01"><text x="15" y="180" class="sans muted" font-size="10.7">A new US proposal targets excess factory capacity;</text>
+  <text x="15" y="193" class="sans muted" font-size="10.7">China and India are among the 14 economies.</text></g>
+  <text x="15" y="211" class="lead-context"><tspan font-weight="700" fill="#B71C1C">STATUS</tspan> · Proposed duties, not tariffs already in force.</text>
 </g>
-<g transform="translate(350 274)">
- <rect class="cardframe" data-main-card="02" width="324" height="219"/>
+<g transform="translate(350 209)" data-region="asia" data-story="02">
+ <rect class="cardframe" data-main-card="02" width="324" height="225"/>
   <rect x="1" y="1" width="322" height="103" fill="#0F1E2E"/>
   <path d="M1 77H323" stroke="#54758A" stroke-width="1"/>
   <rect x="16" y="24" width="56" height="52" rx="3" fill="#173A52" stroke="#63BED0" stroke-width="1"/>
@@ -120,13 +129,14 @@
   <circle cx="23" cy="116" r="9" fill="#317466"/><text x="23" y="120" text-anchor="middle" class="sans" font-size="9" font-weight="700" fill="white">02</text>
   <rect x="202" y="87" width="110" height="15" class="status-reported" data-epistemic-badge="REPORTED"/><text x="257" y="97" text-anchor="middle" class="status-label">REPORTED</text>
   <text x="40" y="118" class="sans" font-size="8.2" font-weight="700" letter-spacing=".25px" fill="#47535A">SEOUL · REUTERS</text>
-  <text x="15" y="146" class="serif ink" font-size="20" font-weight="700">AI doubts shake Asian</text>
-  <text x="15" y="169" class="serif ink" font-size="20" font-weight="700">chip shares: Kospi −6.2%</text>
-  <text x="15" y="188" class="sans muted" font-size="11">Seoul's index closed at 4,697.51 as technology</text>
-  <text x="15" y="203" class="sans muted" font-size="11">shares slid and investors weighed AI spending.</text>
+  <text x="15" y="145" class="serif ink" font-size="20" font-weight="700">AI doubts shake Asian</text>
+  <text x="15" y="166" class="serif ink" font-size="20" font-weight="700">chip shares: Kospi −6.2%</text>
+  <g data-explainer="02"><text x="15" y="180" class="sans muted" font-size="10.7">Seoul's index closed at 4,697.51 as technology</text>
+  <text x="15" y="193" class="sans muted" font-size="10.7">shares slid and investors weighed AI spending.</text></g>
+  <text x="15" y="211" class="lead-context"><tspan font-weight="700" fill="#B71C1C">WHY IT MATTERS</tspan> · Investors question the AI boom.</text>
 </g>
-<g transform="translate(686 274)">
- <rect class="cardframe" data-main-card="03" width="324" height="219"/>
+<g transform="translate(686 209)" data-region="asia" data-story="03">
+ <rect class="cardframe" data-main-card="03" width="324" height="225"/>
   <rect x="1" y="1" width="322" height="103" fill="#0B3B2E"/>
  <circle cx="54" cy="23" r="1.6" fill="#F5E9CC"/><circle cx="101" cy="17" r="1.4" fill="#F5E9CC"/><circle cx="223" cy="30" r="1.5" fill="#F5E9CC"/><circle cx="286" cy="17" r="1.4" fill="#F5E9CC"/>
   <path d="M0 79q52-18 112 0t112-2 100 1v25H0z" fill="#126171"/><path d="M13 75q63 21 134 2t164-1" fill="none" stroke="#66C8BE" stroke-width="2.2"/>
@@ -143,15 +153,16 @@
   <circle cx="23" cy="116" r="9" fill="#AB5633"/><text x="23" y="120" text-anchor="middle" class="sans" font-size="9" font-weight="700" fill="white">03</text>
   <rect x="202" y="87" width="110" height="15" class="status-confirmed" data-epistemic-badge="OFFICIAL"/><text x="257" y="97" text-anchor="middle" class="status-label">OFFICIAL</text>
   <text x="40" y="118" class="sans" font-size="8.2" font-weight="700" letter-spacing=".25px" fill="#47535A">JIUQUAN · REUTERS</text>
-  <text x="15" y="146" class="serif ink" font-size="19" font-weight="700">Pakistan's Zeeshan Ali</text>
-  <text x="15" y="169" class="serif ink" font-size="19" font-weight="700">reaches China's space station</text>
-  <text x="15" y="188" class="sans muted" font-size="11">Shenzhou-24 docks at Tiangong; Ali is the first</text>
-  <text x="15" y="203" class="sans muted" font-size="11">foreign astronaut aboard the station.</text>
+  <text x="15" y="145" class="serif ink" font-size="19" font-weight="700">Pakistan's Zeeshan Ali</text>
+  <text x="15" y="166" class="serif ink" font-size="19" font-weight="700">reaches China's space station</text>
+  <g data-explainer="03"><text x="15" y="180" class="sans muted" font-size="10.7">Shenzhou-24 docks at Tiangong; Ali is the first</text>
+  <text x="15" y="193" class="sans muted" font-size="10.7">foreign astronaut aboard the station.</text></g>
+  <text x="15" y="211" class="lead-context"><tspan font-weight="700" fill="#B71C1C">WHY IT MATTERS</tspan> · A first foreign guest on Tiangong.</text>
 </g>
 
 <!-- Ten small scenes, with shared frames and semantic report badges. -->
-<g transform="translate(14 503)" class="story-card" data-story="04" data-region="oceania" data-safe-card="card-04">
- <rect class="cardframe" width="194" height="105" rx="3"/>
+<g transform="translate(14 441)" class="story-card" data-story="04" data-region="oceania" data-safe-card="card-04">
+ <rect class="cardframe" width="194" height="146" rx="3"/>
  <rect x="1" y="1" width="192" height="50" fill="#0E4A5C"/><path d="M1 39Q39 32 77 40T153 38T193 39v12H1z" fill="#176D78"/><path d="M1 46Q45 41 85 46T160 45T193 46" fill="none" stroke="#89DBD1" stroke-width="2"/>
  <path d="M12 37l17-13 19 4 13-5 19 8-13 12H21z" fill="#63A96E"/><path d="M111 36l13-15 19 2 16 13-8 9h-33z" fill="#4B8B6B"/>
  <path d="M47 35h28l-4 6H48z" fill="#153B49"/><path d="M50 32h14v3H50z" fill="#FFF5D9"/><path d="M69 29v13M64 31l5-5 5 5" fill="none" stroke="#E6CE80" stroke-width="1.5"/>
@@ -160,23 +171,28 @@
   <text x="15" y="45" class="stamp display-stamp" data-story-callout="A$740m" font-size="23">A$740m</text>
   <circle cx="23" cy="60" r="8" class="number" fill="#145A32"/><text x="23" y="62.5" text-anchor="middle" class="number">04</text>
   <rect x="121" y="33" width="61" height="15" class="status-confirmed" data-epistemic-badge="OFFICIAL"/><text x="151.5" y="43" text-anchor="middle" class="status-label">OFFICIAL</text>
-  <text x="36" y="62" class="source-label">CANBERRA · REUTERS</text>
+  <text x="36" y="62" class="source-label">OCEANIA · DIPLOMACY</text>
   <text x="15" y="81" class="headline">Solomons sign Australia</text><text x="15" y="96" class="headline">security treaty</text>
+  <g class="card-explainer" data-explainer="04"><text x="15" y="111">Australia becomes a primary</text><text x="15" y="123">partner under the new pact.</text></g>
+  <text x="15" y="134" class="card-source" data-card-source="04">REUTERS</text>
 </g>
-<g transform="translate(216 503)" class="story-card" data-story="05" data-region="north-africa" data-safe-card="card-05">
- <rect class="cardframe" width="194" height="105" rx="3"/><rect x="1" y="1" width="192" height="50" fill="#4A1515"/>
+<g transform="translate(216 441)" class="story-card" data-story="05" data-region="africa" data-safe-card="card-05">
+ <rect class="cardframe" width="194" height="146" rx="3"/><rect x="1" y="1" width="192" height="50" fill="#4A1515"/>
   <circle cx="156" cy="14" r="9" fill="#FFD166"/><path d="M125 31q-4-9 5-13-1-8 8-12 3 11 7 12-1 6-7 12M149 36q-2-8 7-12-1-8 8-11 3 11 6 12-1 6-8 11" fill="#FF623F"/><path d="M132 25q-3-5 1-8 2 4 4 5m25 7q-2-4 2-7 2 4 3 5" fill="#FFD166"/>
   <path d="M4 38h186v13H4z" fill="#4B4D4C"/><path d="M0 37h41l7-12h39l8 12h80l5 6H0z" fill="#46535A"/><path d="M26 32h19M56 28h24M134 34h16" stroke="#E7E0D5" stroke-width="2"/><circle cx="29" cy="39" r="4" fill="#222F37"/><circle cx="68" cy="39" r="4" fill="#222F37"/><circle cx="155" cy="39" r="4" fill="#222F37"/><path d="M7 29l10-7 10 7m99 3h20m-8-6 8 6-8 6" fill="none" stroke="#A7493E" stroke-width="1.7"/>
   <path d="M15 5h33v15H15z" fill="#C69A5A"/><path d="M48 10h15v2H48zM48 15h11v2H48z" fill="#8B5635"/><path d="M117 30v-8h15v8m5 0v-5h11v5" fill="none" stroke="#71665A" stroke-width="1.5"/>
+  <g aria-label="Burning fuel tanker illustration"><path d="M111 20h51a7 7 0 0 1 0 14h-51a7 7 0 0 1 0-14z" fill="#F5DCA0" stroke="#A9BDC0" stroke-width="1"/><path d="M116 22v10m38-10v10m-44-9h48" stroke="#8D9CA0" stroke-width="1"/><path d="M168 25h10l6 7v5h-16z" fill="#D26C43"/><path d="M172 27h5l4 5h-9z" fill="#8AD0DB"/><circle cx="117" cy="36" r="3" fill="#152A38"/><circle cx="158" cy="36" r="3" fill="#152A38"/><circle cx="177" cy="36" r="3" fill="#152A38"/><path d="M143 22q-5-7 2-12 0 6 4 8-1-7 5-11-2 8 3 12l-3 6z" fill="#FF6D37"/><path d="M146 22l3-8 3 8z" fill="#FFE08A"/></g>
   <rect x="12" y="4" width="170" height="13" fill="#351312"/><text x="18" y="13" class="banner">RING ROAD · CAIRO</text>
   <g data-story-callout="31+ DEAD"><text x="15" y="45" class="stamp display-stamp" font-size="32">31+</text><text x="79" y="42" class="stamp" font-size="11">DEAD</text></g>
   <circle cx="23" cy="60" r="8" class="number" fill="#922B21"/><text x="23" y="62.5" text-anchor="middle" class="number">05</text>
   <rect x="133" y="33" width="49" height="15" class="status-officials" data-epistemic-badge="OFFICIALS"/><text x="157.5" y="43" text-anchor="middle" class="status-label">OFFICIALS</text>
-  <text x="36" y="62" class="source-label">RING ROAD · AP</text>
+  <text x="36" y="62" class="source-label">AFRICA · DISASTER</text>
   <text x="15" y="81" class="headline">Cairo tanker fire kills</text><text x="15" y="96" class="headline">at least 31 people</text>
+  <g class="card-explainer" data-explainer="05"><text x="15" y="111">Fuel tanker crashes and burns</text><text x="15" y="123">on the capital's ring road.</text></g>
+  <text x="15" y="134" class="card-source" data-card-source="05">AP · OFFICIALS' TALLY</text>
 </g>
-<g transform="translate(418 503)" class="story-card" data-story="06" data-region="asia" data-safe-card="card-06">
- <rect class="cardframe" width="194" height="105" rx="3"/><rect x="1" y="1" width="192" height="50" fill="#0E4A5C"/>
+<g transform="translate(418 441)" class="story-card" data-story="06" data-region="asia" data-safe-card="card-06">
+ <rect class="cardframe" width="194" height="146" rx="3"/><rect x="1" y="1" width="192" height="50" fill="#0E4A5C"/>
  <path d="M1 22l28-18h53l22 17-26 5-20-7-27 8z" fill="#71A987"/><path d="M1 27l26-8 19 6 14-5 21 7 21-5 25 8 25-6 41 11v15H1z" fill="#4B8B6B"/>
  <path d="M1 35q28-8 54 0t52 0 43 1 43 0v15H1z" fill="#23889A"/><path d="M1 42q32-6 62 0t61 0 69 0" fill="none" stroke="#B3E5DB" stroke-width="2"/>
   <path d="M110 34V12h21v22m-27-22h34" fill="none" stroke="#5A4938" stroke-width="2"/><circle cx="120" cy="10" r="4" fill="#E0AE68"/><path d="M120 14v20m0-12h-8m8 0h8" stroke="#594536" stroke-width="1.3"/>
@@ -185,11 +201,13 @@
    <g data-story-callout="9 DEAD"><text x="15" y="45" class="stamp display-stamp" font-size="38">9</text><text x="47" y="42" class="stamp" font-size="11">DEAD</text></g>
    <circle cx="23" cy="60" r="8" class="number" fill="#922B21"/><text x="23" y="62.5" text-anchor="middle" class="number">06</text>
    <rect x="116" y="33" width="66" height="15" class="status-reported" data-epistemic-badge="REPORTED"/><text x="149" y="43" text-anchor="middle" class="status-label">REPORTED</text>
-   <text x="36" y="62" class="source-label">WEST JAVA · AP</text>
+   <text x="36" y="62" class="source-label">ASIA · MINE RESCUE</text>
    <text x="15" y="81" class="headline">Mine flood kills nine</text><text x="15" y="96" class="headline">17 believed trapped</text>
+   <g class="card-explainer" data-explainer="06"><text x="15" y="111">Flood began earlier in the week;</text><text x="15" y="123">Wednesday's new rescue tally.</text></g>
+   <text x="15" y="134" class="card-source" data-card-source="06">AP · WEST JAVA, INDONESIA</text>
 </g>
-<g transform="translate(620 503)" class="story-card" data-story="07" data-region="middle-east" data-safe-card="card-07">
- <rect class="cardframe" width="194" height="105" rx="3"/><rect x="1" y="1" width="192" height="50" fill="#0F1E2E"/>
+<g transform="translate(620 441)" class="story-card" data-story="07" data-region="middle-east" data-safe-card="card-07">
+ <rect class="cardframe" width="194" height="146" rx="3"/><rect x="1" y="1" width="192" height="50" fill="#0F1E2E"/>
  <circle cx="29" cy="24" r="12" fill="#167A83"/><circle cx="29" cy="24" r="7" fill="none" stroke="#8DDED1" stroke-width="1.6"/><circle cx="29" cy="24" r="2.5" fill="#FFD166"/>
  <path d="M29 24L65 9M29 24L64 37" stroke="#83D4D5" stroke-width="1.4" stroke-dasharray="3 2"/>
  <path d="M84 37h99v14H84z" fill="#193A4C"/><path d="M92 37V21h18v16M118 37V15h20v22M147 37V23h18v14" fill="#4B8B6B" stroke="#EDF0D6" stroke-width="1.4"/><path d="M94 25h14M122 20h12M151 28h10" stroke="#FFD166" stroke-width="2"/>
@@ -199,11 +217,13 @@
   <g data-story-callout="4 DRONES"><text x="15" y="45" class="stamp display-stamp" font-size="38">4</text><text x="49" y="42" class="stamp" font-size="11">DRONES</text></g>
   <circle cx="23" cy="60" r="8" class="number" fill="#145A32"/><text x="23" y="62.5" text-anchor="middle" class="number">07</text>
   <rect x="133" y="33" width="49" height="15" class="status-officials" data-epistemic-badge="OFFICIALS"/><text x="157.5" y="43" text-anchor="middle" class="status-label">OFFICIALS</text>
-  <text x="36" y="62" class="source-label">SAUDI · AL JAZEERA</text>
+  <text x="36" y="62" class="source-label">MIDDLE EAST · SECURITY</text>
   <text x="15" y="81" class="headline">Saudi says air defences</text><text x="15" y="96" class="headline">stopped four drones</text>
+  <g class="card-explainer" data-explainer="07"><text x="15" y="111">After Tuesday's Hodeidah strike,</text><text x="15" y="123">coalition reports interceptions.</text></g>
+  <text x="15" y="134" class="card-source" data-card-source="07">AL JAZEERA · COALITION SAYS</text>
 </g>
-<g transform="translate(822 503)" class="story-card" data-story="08" data-region="middle-east" data-safe-card="card-08">
- <rect class="cardframe" width="188" height="105" rx="3"/><rect x="1" y="1" width="186" height="50" fill="#4A1515"/>
+<g transform="translate(822 441)" class="story-card" data-story="08" data-region="middle-east" data-safe-card="card-08">
+ <rect class="cardframe" width="188" height="146" rx="3"/><rect x="1" y="1" width="186" height="50" fill="#4A1515"/>
  <circle cx="157" cy="11" r="8" fill="#FFD166"/><path d="M1 43l22-13 12 5 16-20 13 18 20-15 17 23 14-9 21 9 11-11 20 9v12H1z" fill="#79817A"/>
  <path d="M25 20h19v23H25zM51 24h18v19H51zM107 18h23v25h-23z" fill="#A5AB9A"/><path d="M34 24v5m26-1v5m57-9v6" stroke="#E6D9C8" stroke-width="2"/>
   <path d="M7 43h174" stroke="#FF7668" stroke-width="2"/><path d="M87 11c-2 7-1 10 3 13 4-3 4-7 2-12M96 15l5 4-6 3" fill="#FF623F"/>
@@ -212,12 +232,14 @@
   <text x="15" y="45" class="stamp display-stamp" data-story-callout="GAZA" font-size="24">GAZA</text>
   <circle cx="23" cy="60" r="8" class="number" fill="#A94A42"/><text x="23" y="62.5" text-anchor="middle" class="number">08</text>
   <rect x="122" y="33" width="54" height="15" class="status-reported" data-epistemic-badge="REPORTED"/><text x="149" y="43" text-anchor="middle" class="status-label">REPORTED</text>
-  <text x="36" y="62" class="source-label">SHAATI CAMP · REUTERS</text>
+  <text x="36" y="62" class="source-label">MIDDLE EAST · CONFLICT</text>
   <text x="15" y="81" class="headline">Hamas official killed in</text><text x="15" y="96" class="headline">strike with his family</text>
+  <g class="card-explainer" data-explainer="08"><text x="15" y="111">Official killed with his wife</text><text x="15" y="123">and children, Reuters reports.</text></g>
+  <text x="15" y="134" class="card-source" data-card-source="08">REUTERS · SHAATI CAMP, GAZA</text>
 </g>
 
-<g transform="translate(14 615)" class="story-card" data-story="09" data-region="africa" data-safe-card="card-09">
- <rect class="cardframe" width="194" height="105" rx="3"/><rect x="1" y="1" width="192" height="50" fill="#4A1515"/>
+<g transform="translate(14 593)" class="story-card" data-story="09" data-region="africa" data-safe-card="card-09">
+ <rect class="cardframe" width="194" height="146" rx="3"/><rect x="1" y="1" width="192" height="50" fill="#4A1515"/>
  <circle cx="153" cy="13" r="10" fill="#FFD166"/><path d="M1 39l21-7 14 3 17-11 18 10 20-7 15 9 23-13 20 10 20-7 18 8v16H1z" fill="#638468"/>
  <path d="M40 41V25h18v16M63 41V30h13v11M109 41V27h20v14" fill="#B1804E"/><path d="M43 29h12m-12 5h12m60-3h13" stroke="#FFF2D4" stroke-width="1.5"/>
   <path d="M86 9h11l4 4-5 6H85z" fill="#465362" stroke="#37404B" stroke-width="1"/><circle cx="83" cy="11" r="2" fill="#3D4D59"/><circle cx="101" cy="11" r="2" fill="#3D4D59"/><path d="M90 19l-8 11m10-11 9 11" stroke="#536777" stroke-width="1.2"/><path d="M78 31l29 4" stroke="#B71C1C" stroke-width="1.1" stroke-dasharray="3 2"/>
@@ -226,11 +248,13 @@
    <g data-story-callout="19 DEAD"><text x="15" y="45" class="stamp display-stamp" font-size="34">19</text><text x="64" y="42" class="stamp" font-size="11">DEAD</text></g>
    <circle cx="23" cy="60" r="8" class="number" fill="#922B21"/><text x="23" y="62.5" text-anchor="middle" class="number">09</text>
    <rect x="122" y="33" width="60" height="15" class="status-reported" data-epistemic-badge="REPORTED"/><text x="152" y="43" text-anchor="middle" class="status-label">REPORTED</text>
-   <text x="36" y="62" class="source-label">REUTERS · RIGHTS GROUP</text>
+   <text x="36" y="62" class="source-label">AFRICA · CIVILIAN SAFETY</text>
    <text x="15" y="81" class="headline">Sudan strikes kill 19</text><text x="15" y="96" class="headline">civilians, group says</text>
+   <g class="card-explainer" data-explainer="09"><text x="15" y="111">Rights group cites drone attacks</text><text x="15" y="123">across southeastern Sudan.</text></g>
+   <text x="15" y="134" class="card-source" data-card-source="09">REUTERS · RIGHTS GROUP</text>
 </g>
-<g transform="translate(216 615)" class="story-card" data-story="10" data-region="europe" data-safe-card="card-10">
- <rect class="cardframe" width="194" height="105" rx="3"/><rect x="1" y="1" width="192" height="50" fill="#1E242B"/>
+<g transform="translate(216 593)" class="story-card" data-story="10" data-region="europe" data-safe-card="card-10">
+ <rect class="cardframe" width="194" height="146" rx="3"/><rect x="1" y="1" width="192" height="50" fill="#1E242B"/>
  <path d="M5 35l23-18 22 18v15H5z" fill="#C17D4F"/><path d="M10 37h35v13H10z" fill="#D1AD72"/><path d="M59 40l15-17 17 17v10H59zM139 39l15-15 16 15v11h-31z" fill="#92805C"/>
  <path d="M17 42h5v8h-5m55-8h7v8h-7m51-13h31v19h-31z" fill="#F4F0E7" stroke="#8D8373" stroke-width="1"/><path d="M124 39h18m-18 5h13m-13 5h16" stroke="#6D7C83" stroke-width="1"/>
  <path d="M101 37v-21m0 3l10 8-10 3" fill="none" stroke="#B71C1C" stroke-width="2.5"/><path d="M95 40h12" stroke="#555E5D" stroke-width="1.5"/>
@@ -238,11 +262,13 @@
  <text x="15" y="45" class="stamp display-stamp" data-story-callout="+26%" font-size="24">+26%</text>
  <circle cx="20" cy="60" r="8" class="number" fill="#355F88"/><text x="20" y="62.5" text-anchor="middle" class="number">10</text>
  <rect x="116" y="33" width="66" height="15" class="status-officials" data-epistemic-badge="OFFICIALS"/><text x="149" y="43" text-anchor="middle" class="status-label">OFFICIALS</text>
- <text x="36" y="62" class="source-label">LONDON · OFGEM</text>
+ <text x="36" y="62" class="source-label">EUROPE · ENERGY</text>
  <text x="15" y="81" class="headline">UK energy price cap to</text><text x="15" y="96" class="headline">rise 26% in January</text>
+ <g class="card-explainer" data-explainer="10"><text x="15" y="111">OFGEM sets a higher cap;</text><text x="15" y="123">new bills apply in January.</text></g>
+ <text x="15" y="134" class="card-source" data-card-source="10">OFGEM · REUTERS</text>
 </g>
-<g transform="translate(418 615)" class="story-card" data-story="11" data-region="north-america" data-safe-card="card-11">
- <rect class="cardframe" width="194" height="105" rx="3"/><rect x="1" y="1" width="192" height="50" fill="#1E242B"/>
+<g transform="translate(418 593)" class="story-card" data-story="11" data-region="north-america" data-safe-card="card-11">
+ <rect class="cardframe" width="194" height="146" rx="3"/><rect x="1" y="1" width="192" height="50" fill="#1E242B"/>
  <circle cx="158" cy="12" r="9" fill="#FFD166"/><path d="M1 37h27l5-15h11l6 15h17V27h9v10h34l6-13h12l6 13h55v14H1z" fill="#53716C"/>
  <path d="M9 37q20-15 40 1t42 0 43 0 58-2v14H9z" fill="#126477"/><path d="M5 40q17-11 36 0t39 0 41 0 72 0" fill="none" stroke="#8DD6D7" stroke-width="2"/>
  <path d="M36 17v22m-6-18h12m-9 9h8" stroke="#F2DCA9" stroke-width="1.5"/><path d="M122 24l7-8 7 8" fill="none" stroke="#66C8D0" stroke-width="1.5"/><circle cx="129" cy="15" r="3" fill="#FF7668"/>
@@ -250,23 +276,29 @@
   <text x="15" y="45" class="stamp display-stamp" data-story-callout="KING TIDE" font-size="20">KING TIDE</text>
  <circle cx="20" cy="60" r="8" class="number" fill="#355F88"/><text x="20" y="62.5" text-anchor="middle" class="number">11</text>
  <rect x="136" y="33" width="46" height="15" class="status-forecast" data-epistemic-badge="FORECAST"/><text x="159" y="43" text-anchor="middle" class="status-label">FORECAST</text>
- <text x="36" y="62" class="source-label">BBC · NWS</text>
+ <text x="36" y="62" class="source-label">AMERICAS · CLIMATE</text>
  <text x="15" y="81" class="headline">California warns of King</text><text x="15" y="96" class="headline">Tide coastal flooding</text>
+ <g class="card-explainer" data-explainer="11"><text x="15" y="111">Coastal flooding is forecast</text><text x="15" y="123">during holiday high tides.</text></g>
+ <text x="15" y="134" class="card-source" data-card-source="11">BBC · NWS FORECAST</text>
 </g>
-<g transform="translate(620 615)" class="story-card" data-story="12" data-region="latin-america" data-safe-card="card-12">
- <rect class="cardframe" width="194" height="105" rx="3"/><rect x="1" y="1" width="192" height="50" fill="#0E4A5C"/>
- <path d="M1 40l29-19 22 18 21-14 23 17 23-16 22 18 26-17 27 15v10H1z" fill="#4B8B6B"/><path d="M21 40l15-12 16 12m38 0 17-15 18 15m28 0 17-10 14 10" fill="none" stroke="#E4C97F" stroke-width="2"/>
- <path d="M47 35h22l9 6H42z" fill="#173C3B"/><circle cx="52" cy="34" r="3" fill="#FF9A64"/><path d="M58 33l6-10 5 10" fill="#9AC878"/><path d="M100 15c12-5 25-1 30 4m-22 2 14-8 6 1" fill="none" stroke="#D3E9D2" stroke-width="2"/><path d="M113 18l-2 5 5-2" fill="#FFD166"/>
- <path d="M140 21h22m-15-4 4 4-4 4" stroke="#FFD166" stroke-width="1.7" fill="none"/>
- <rect x="12" y="4" width="170" height="13" rx="1" fill="#092C3B"/><text x="18" y="13" class="banner">DROUGHT · CLOUD SEEDING</text>
- <text x="15" y="45" class="stamp display-stamp" data-story-callout="DROUGHT" font-size="21">DROUGHT</text>
- <circle cx="20" cy="60" r="8" class="number" fill="#317466"/><text x="20" y="62.5" text-anchor="middle" class="number">12</text>
- <rect x="138" y="33" width="44" height="15" class="status-reported" data-epistemic-badge="REPORTED"/><text x="160" y="43" text-anchor="middle" class="status-label">REPORTED</text>
- <text x="36" y="62" class="source-label">HONDURAS · AP</text>
- <text x="15" y="81" class="headline">Honduras weighs cloud</text><text x="15" y="96" class="headline">seeding to fight drought</text>
+<g transform="translate(620 593)" class="story-card" data-story="12" data-region="oceania" data-safe-card="card-12">
+ <rect class="cardframe" width="194" height="146" rx="3"/><rect x="1" y="1" width="192" height="50" fill="#0E1E32"/>
+ <path d="M1 45h192v6H1z" fill="#173A52"/>
+ <rect x="28" y="18" width="29" height="30" rx="3" fill="#364F68" stroke="#89D7E2" stroke-width="1.2"/><rect x="32" y="21" width="21" height="20" fill="#F3EDDC"/>
+ <path d="M37 25h12v8h-7l-4 3v-3h-1z" fill="#247C88"/><circle cx="42.5" cy="44.5" r="1.5" fill="#F3EDDC"/>
+ <path d="M99 18l17 5v9c0 8-8 12-17 17-9-5-17-9-17-17v-9z" fill="#247C88" stroke="#A4DFDC" stroke-width="1.3"/><path d="M90 31l6 6 12-13" fill="none" stroke="#FFD166" stroke-width="3"/>
+ <path d="M145 24h27m-22-4v9m8-9v9m8-9v9" stroke="#F1DBAD" stroke-width="1.5"/><path d="M154 29h10l5 5-14 5-6-5z" fill="#D9B86A"/>
+ <rect x="12" y="4" width="170" height="13" fill="#102F45"/><text x="18" y="13" class="banner">CANBERRA · ONLINE SAFETY</text>
+ <text x="15" y="45" class="stamp display-stamp" data-story-callout="TECH LAW" font-size="18.5">TECH LAW</text>
+ <circle cx="20" cy="60" r="8" class="number" fill="#37684F"/><text x="20" y="62.5" text-anchor="middle" class="number">12</text>
+ <rect x="125" y="33" width="57" height="15" class="status-reported" data-epistemic-badge="REPORTED"/><text x="153.5" y="43" text-anchor="middle" class="status-label">REPORTED</text>
+ <text x="36" y="62" class="source-label">OCEANIA · TECHNOLOGY</text>
+ <text x="15" y="81" class="headline">Australia passes new</text><text x="15" y="96" class="headline">online-safety law</text>
+ <g class="card-explainer" data-explainer="12"><text x="15" y="111">Tech giants face potentially</text><text x="15" y="123">multibillion-dollar penalties.</text></g>
+ <text x="15" y="134" class="card-source" data-card-source="12">AP · CANBERRA</text>
 </g>
-<g transform="translate(822 615)" class="story-card" data-story="13" data-region="latin-america" data-safe-card="card-13">
- <rect class="cardframe" width="188" height="105" rx="3"/><rect x="1" y="1" width="186" height="50" fill="#0B3B2E"/>
+<g transform="translate(822 593)" class="story-card" data-story="13" data-region="latin-america" data-safe-card="card-13">
+ <rect class="cardframe" width="188" height="146" rx="3"/><rect x="1" y="1" width="186" height="50" fill="#0B3B2E"/>
  <circle cx="166" cy="12" r="8" fill="#FFD166"/><path d="M1 37l17-23 17 23 17-30 18 30 17-18 15 18 15-29 16 29 17-19 17 19v14H1z" fill="#4B8B6B"/><path d="M1 45q32-8 60 0t60 0 66 0v6H1z" fill="#126477"/>
  <path d="M12 40h35l-4 7H17z" fill="#654D3A"/><path d="M26 36v-10m0 0 9 3" stroke="#F2DCA9" stroke-width="1.7"/><circle cx="23" cy="36" r="2" fill="#FFD166"/><circle cx="31" cy="36" r="2" fill="#FF9A64"/>
  <path d="M78 22l8 4 7-2 6 7-9 5-8-4z" fill="#D9B86A"/><path d="M83 35v10m7-10v10" stroke="#F2E6BF" stroke-width="2"/><path d="M120 35v-9m0 0 8 2-8 3" stroke="#FFD166" stroke-width="1.5"/><path d="M146 29l10-5 8 4" fill="none" stroke="#F3BD71" stroke-width="2"/>
@@ -274,13 +306,15 @@
  <text x="15" y="45" class="stamp display-stamp" data-story-callout="FOREST">FOREST</text>
  <circle cx="20" cy="60" r="8" class="number" fill="#145A32"/><text x="20" y="62.5" text-anchor="middle" class="number">13</text>
  <rect x="121" y="33" width="55" height="15" class="status-reported" data-epistemic-badge="REPORTED"/><text x="148.5" y="43" text-anchor="middle" class="status-label">REPORTED</text>
- <text x="33" y="62" class="source-label">SURINAME · AP</text>
+ <text x="33" y="62" class="source-label">LATIN AMERICA · FOREST</text>
  <text x="15" y="81" class="headline">Saamaka guard Amazon</text><text x="15" y="96" class="headline">forests from mining</text>
+ <g class="card-explainer" data-explainer="13"><text x="15" y="111">Saamaka communities resist</text><text x="15" y="123">illegal cutting and mining.</text></g>
+ <text x="15" y="134" class="card-source" data-card-source="13">AP · SURINAME</text>
 </g>
 
 <!-- Atlas and compact dispatches. -->
-<path d="M14 730H1010" class="rule"/>
-<g transform="translate(14 738)" data-atlas-map="equirectangular">
+<path d="M14 738H1010" class="rule"/>
+<g transform="translate(14 746)" data-atlas-map="equirectangular">
  <text x="1" y="12" class="micro navy">WHERE THE DAY LANDED</text>
   <rect x="0" y="20" width="272" height="177" fill="#0B1F33" stroke="#315064"/>
   <path d="M8 91H264M136 28V141" stroke="#456B7B" stroke-width=".4" stroke-dasharray="2 3"/>
@@ -310,7 +344,7 @@
   <g data-geo-story="9" data-lon="34.5" data-lat="12.5"><path class="geo-leader" d="M159.46 81.625L149 90"/><circle class="geo-anchor" data-anchor="9" cx="159.46" cy="81.625" r="1.8"/><circle class="geo-feature" cx="149" cy="90" r="6.8"/><text x="149" y="92.3" class="geo-label" data-map-label="9">09</text></g>
   <g data-geo-story="10" data-lon="-.127" data-lat="51.5"><path class="geo-leader" d="M135.914 52.375L121 44"/><circle class="geo-anchor" data-anchor="10" cx="135.914" cy="52.375" r="1.8"/><circle class="geo-feature" cx="121" cy="44" r="6.8"/><text x="121" y="46.3" class="geo-label" data-map-label="10">10</text></g>
   <g data-geo-story="11" data-lon="-122.5" data-lat="37.6"><path class="geo-leader" d="M52.7 62.8L39 55"/><circle class="geo-anchor" data-anchor="11" cx="52.7" cy="62.8" r="1.8"/><circle class="geo-feature" cx="39" cy="55" r="6.8"/><text x="39" y="57.3" class="geo-label" data-map-label="11">11</text></g>
-  <g data-geo-story="12" data-lon="-87.2" data-lat="14.1"><path class="geo-leader" d="M76.704 80.425L64 92"/><circle class="geo-anchor" data-anchor="12" cx="76.704" cy="80.425" r="1.8"/><circle class="geo-feature" cx="64" cy="92" r="6.8"/><text x="64" y="94.3" class="geo-label" data-map-label="12">12</text></g>
+  <g data-geo-story="12" data-region="oceania" data-lon="149.13" data-lat="-35.28"><path class="geo-leader" d="M237.408 117.46L235 127"/><circle class="geo-anchor" data-anchor="12" cx="237.408" cy="117.46" r="1.8"/><circle class="geo-feature" cx="235" cy="127" r="6.8"/><text x="235" y="129.3" class="geo-label" data-map-label="12">12</text></g>
   <g data-geo-story="13" data-lon="-55.9" data-lat="4"><path class="geo-leader" d="M97.988 88L109 100"/><circle class="geo-anchor" data-anchor="13" cx="97.988" cy="88" r="1.8"/><circle class="geo-feature" cx="109" cy="100" r="6.8"/><text x="109" y="102.3" class="geo-label" data-map-label="13">13</text></g>
   <g data-geo-story="14" data-lon="-74" data-lat="40.7"><path class="geo-leader" d="M85.68 60.475L96 59"/><circle class="geo-anchor" data-anchor="14" cx="85.68" cy="60.475" r="1.1"/><circle cx="96" cy="59" r="4" fill="#67BDE5"/><text x="96" y="60.8" class="geo-brief" data-map-label="14">14</text></g>
   <g data-geo-story="15" data-lon="-77" data-lat="38.9"><path class="geo-leader" d="M83.64 61.825L84 65"/><circle class="geo-anchor" data-anchor="15" cx="83.64" cy="61.825" r="1.1"/><circle cx="84" cy="65" r="4" fill="#67BDE5"/><text x="84" y="66.8" class="geo-brief" data-map-label="15">15</text></g>
@@ -338,7 +372,7 @@
   <g data-geo-story="41" data-lon="5.29" data-lat="52.13"><path class="geo-leader" d="M139.597 51.903L156 35"/><circle class="geo-anchor" data-anchor="41" cx="139.597" cy="51.903" r="1.1"/><circle cx="156" cy="35" r="4" fill="#94B9F0"/><text x="156" y="36.8" class="geo-brief" data-map-label="41">41</text></g>
   <g data-geo-story="42" data-lon="-9.14" data-lat="38.72"><path class="geo-leader" d="M129.785 61.96L119 73"/><circle class="geo-anchor" data-anchor="42" cx="129.785" cy="61.96" r="1.1"/><circle cx="119" cy="73" r="4" fill="#94B9F0"/><text x="119" y="74.8" class="geo-brief" data-map-label="42">42</text></g>
   <g data-geo-story="43" data-lon="-17.98" data-lat="27.74"><path class="geo-leader" d="M123.774 70.195L117 84"/><circle class="geo-anchor" data-anchor="43" cx="123.774" cy="70.195" r="1.1"/><circle cx="117" cy="84" r="4" fill="#94B9F0"/><text x="117" y="85.8" class="geo-brief" data-map-label="43">43</text></g>
-  <g data-geo-story="44" data-lon="149.13" data-lat="-35.28"><path class="geo-leader" d="M237.408 117.46L235 127"/><circle class="geo-anchor" data-anchor="44" cx="237.408" cy="117.46" r="1.1"/><circle cx="235" cy="127" r="4" fill="#96D5B4"/><text x="235" y="128.8" class="geo-brief" data-map-label="44">44</text></g>
+  <g data-geo-story="44" data-region="latin-america" data-lon="-87.2" data-lat="14.1"><path class="geo-leader" d="M76.704 80.425L64 92"/><circle class="geo-anchor" data-anchor="44" cx="76.704" cy="80.425" r="1.1"/><circle cx="64" cy="92" r="4" fill="#E8AE74"/><text x="64" y="93.8" class="geo-brief" data-map-label="44">44</text></g>
   <path d="M8 141H264" stroke="#456B7B" stroke-width=".5"/>
   <text x="8" y="155" class="sans" font-size="6.3" font-weight="700" fill="#D7DEE8">WORLD / SPACE</text>
   <g data-global-story="18"><rect x="78" y="146" width="16" height="12" fill="#D7DEE8"/><text x="86" y="154.5" class="geo-label" data-map-label="18">18</text></g>
@@ -359,7 +393,7 @@
   <text x="0" y="212" class="sans muted" font-size="8.8" data-map-caption="brief-count">13 scenes · 31 briefs · labels linked to sites</text>
 </g>
 
-<g transform="translate(306 738)" data-brief-column="1">
+<g transform="translate(306 746)" data-brief-column="1">
  <text x="0" y="12" class="micro navy">31 MORE REPORTS · 14–24</text><path d="M0 18H224" class="rule"/>
  <g transform="translate(0 29)" data-brief="14" data-region="north-america"><rect y="-7" width="13" height="8.5" fill="#355F88"/><text x="6.5" y="-.6" class="brief-id">14</text><text x="18" class="brief-copy" data-brief-copy="14"><tspan font-weight="700">Wall Street:</tspan> Dow +0.3%;</text><text x="18" y="9" class="brief-copy">Nasdaq falls 0.6%. <tspan class="brief-source" data-source="AP">AP</tspan></text></g>
  <g transform="translate(0 46.8)" data-brief="15" data-region="north-america"><rect y="-7" width="13" height="8.5" fill="#355F88"/><text x="6.5" y="-.6" class="brief-id">15</text><text x="18" class="brief-copy" data-brief-copy="15"><tspan font-weight="700">Trump portfolios:</tspan> records show</text><text x="18" y="9" class="brief-copy">44 Nvidia trades in 2026. <tspan class="brief-source" data-source="BBC">BBC</tspan></text></g>
@@ -373,7 +407,7 @@
  <g transform="translate(0 189.2)" data-brief="23" data-region="middle-east"><rect y="-7" width="13" height="8.5" fill="#A94A42"/><text x="6.5" y="-.6" class="brief-id">23</text><text x="18" class="brief-copy" data-brief-copy="23"><tspan font-weight="700">Iran:</tspan> officials say the country</text><text x="18" y="9" class="brief-copy">can endure a US blockade. <tspan class="brief-source" data-source="Reuters">Reuters</tspan></text></g>
  <g transform="translate(0 207)" data-brief="24" data-region="world"><rect y="-7" width="13" height="8.5" fill="#59656F"/><text x="6.5" y="-.6" class="brief-id">24</text><text x="18" class="brief-copy" data-brief-copy="24"><tspan font-weight="700">Oil rises</tspan> on supply fears;</text><rect x="183" y="-7" width="39" height="8.5" fill="#784212"/><text x="202.5" y="-.6" class="brief-status">CLAIM</text><text x="18" y="9" class="brief-copy">Houthi attack claims cited. <tspan class="brief-source" data-source="Reuters">Reuters</tspan></text></g>
 </g>
-<g transform="translate(546 738)" data-brief-column="2">
+<g transform="translate(546 746)" data-brief-column="2">
  <text x="0" y="12" class="micro navy">POLITICS &amp; ECONOMY · 25–34</text><path d="M0 18H224" class="rule"/>
  <g transform="translate(0 29)" data-brief="25" data-region="world"><rect y="-7" width="13" height="8.5" fill="#59656F"/><text x="6.5" y="-.6" class="brief-id">25</text><text x="18" class="brief-copy" data-brief-copy="25"><tspan font-weight="700">Gold:</tspan> price hovers near</text><text x="18" y="9" class="brief-copy">a more-than-one-year low. <tspan class="brief-source" data-source="Reuters">Reuters</tspan></text></g>
  <g transform="translate(0 46.8)" data-brief="26" data-region="africa"><rect y="-7" width="13" height="8.5" fill="#806027"/><text x="6.5" y="-.6" class="brief-id">26</text><text x="18" class="brief-copy" data-brief-copy="26"><tspan font-weight="700">Madagascar:</tspan> lawmakers remove</text><text x="18" y="9" class="brief-copy">Assembly speaker. <tspan class="brief-source" data-source="Bloomberg">Bloomberg / FDD</tspan></text></g>
@@ -386,7 +420,7 @@
  <g transform="translate(0 171.4)" data-brief="33" data-region="africa"><rect y="-7" width="13" height="8.5" fill="#806027"/><text x="6.5" y="-.6" class="brief-id">33</text><text x="18" class="brief-copy" data-brief-copy="33"><tspan font-weight="700">Nigeria:</tspan> $220m meth seized;</text><text x="18" y="9" class="brief-copy">five Mexican suspects held. <tspan class="brief-source" data-source="AP">AP</tspan></text></g>
  <g transform="translate(0 189.2)" data-brief="34" data-region="africa"><rect y="-7" width="13" height="8.5" fill="#806027"/><text x="6.5" y="-.6" class="brief-id">34</text><text x="18" class="brief-copy" data-brief-copy="34"><tspan font-weight="700">South Africa:</tspan> court sets aside</text><text x="18" y="9" class="brief-copy">the Phala Phala report. <tspan class="brief-source" data-source="AP">AP</tspan></text></g>
 </g>
-<g transform="translate(786 738)" data-brief-column="3">
+<g transform="translate(786 746)" data-brief-column="3">
  <text x="0" y="12" class="micro navy">WORLD &amp; SOCIETY · 35–44</text><path d="M0 18H224" class="rule"/>
  <g transform="translate(0 29)" data-brief="35" data-region="europe"><rect y="-7" width="13" height="8.5" fill="#345C86"/><text x="6.5" y="-.6" class="brief-id">35</text><text x="18" class="brief-copy" data-brief-copy="35"><tspan font-weight="700">Vatican:</tspan> Pope launches</text><text x="18" y="9" class="brief-copy">a prison-ministry initiative. <tspan class="brief-source" data-source="AP">AP</tspan></text></g>
  <g transform="translate(0 46.8)" data-brief="36" data-region="world"><rect y="-7" width="13" height="8.5" fill="#59656F"/><text x="6.5" y="-.6" class="brief-id">36</text><text x="18" class="brief-copy" data-brief-copy="36"><tspan font-weight="700">Land mines:</tspan> casualties reach</text><text x="18" y="9" class="brief-copy">a five-year high, monitor says. <tspan class="brief-source" data-source="AP">AP</tspan></text></g>
@@ -397,12 +431,12 @@
  <g transform="translate(0 135.8)" data-brief="41" data-region="europe"><rect y="-7" width="13" height="8.5" fill="#345C86"/><text x="6.5" y="-.6" class="brief-id">41</text><text x="18" class="brief-copy" data-brief-copy="41"><tspan font-weight="700">Netherlands:</tspan> recovering wolf</text><text x="18" y="9" class="brief-copy">population divides residents. <tspan class="brief-source" data-source="AP">AP</tspan></text></g>
  <g transform="translate(0 153.6)" data-brief="42" data-region="europe"><rect y="-7" width="13" height="8.5" fill="#345C86"/><text x="6.5" y="-.6" class="brief-id">42</text><text x="18" class="brief-copy" data-brief-copy="42"><tspan font-weight="700">Football:</tspan> Man United held</text><text x="18" y="9" class="brief-copy">on Fernandes' Sporting return. <tspan class="brief-source" data-source="Reuters">Reuters</tspan></text></g>
  <g transform="translate(0 171.4)" data-brief="43" data-region="europe"><rect y="-7" width="13" height="8.5" fill="#345C86"/><text x="6.5" y="-.6" class="brief-id">43</text><text x="18" class="brief-copy" data-brief-copy="43"><tspan font-weight="700">Canary Islands:</tspan> migrant arrivals</text><text x="18" y="9" class="brief-copy">break single-day record. <tspan class="brief-source" data-source="Reuters">Reuters</tspan></text></g>
- <g transform="translate(0 189.2)" data-brief="44" data-region="oceania"><rect y="-7" width="13" height="8.5" fill="#37684F"/><text x="6.5" y="-.6" class="brief-id">44</text><text x="18" class="brief-copy" data-brief-copy="44"><tspan font-weight="700">Australia:</tspan> online-safety law</text><text x="18" y="9" class="brief-copy">puts Big Tech at risk of fines. <tspan class="brief-source" data-source="AP">AP</tspan></text></g>
+ <g transform="translate(0 189.2)" data-brief="44" data-region="latin-america"><rect y="-7" width="13" height="8.5" fill="#AB5633"/><text x="6.5" y="-.6" class="brief-id">44</text><text x="18" class="brief-copy" data-brief-copy="44"><tspan font-weight="700">Honduras:</tspan> weighs cloud seeding</text><text x="18" y="9" class="brief-copy">to combat drought. <tspan class="brief-source" data-source="AP">AP</tspan></text></g>
 </g>
 
-<rect x="14" y="963" width="996" height="38" fill="#F1E9DD" stroke="#B43234"/>
-<text x="24" y="979" class="micro red">DATE CHECK</text>
-<text x="103" y="979" class="sans ink" font-size="9.3">Mine rescue figures are the Wednesday update; the flooding began earlier in the week. Hodeidah's strike (24 Nov) is not dated as today's event.</text>
-<text x="103" y="994" class="sans ink" font-size="9.3">Thanksgiving Day (26 Nov) is tomorrow; only forecasts and travel preparations first reported on the 25th appear here.</text>
+<rect x="14" y="970" width="996" height="31" fill="#F1E9DD" stroke="#B43234"/>
+<text x="24" y="983" class="micro red">DATE CHECK</text>
+<text x="103" y="983" class="sans ink" font-size="8.8">Mine rescue figures are the Wednesday update; the flooding began earlier in the week. Hodeidah's strike (24 Nov) is not dated as today's event.</text>
+<text x="103" y="995" class="sans ink" font-size="8.8">Thanksgiving Day (26 Nov) is tomorrow; only forecasts and travel preparations first reported on the 25th appear here.</text>
 <g data-footer="legend"><text x="19" y="1008" class="sans muted" font-size="7.8">OFFICIAL = public record · OFFICIALS = authorities say · REPORTED = press report · FORECAST = expected · CLAIM = unverified · Sources beside stories · Original art</text></g>
 </svg>

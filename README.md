@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261125/argaromit-lab/project-news-image-20261125/rank.svg)](https://make.fun/bounty/news-image-20261125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261125)
 [![reward](https://make.fun/badge/news-image-20261125/argaromit-lab/project-news-image-20261125/reward.svg)](https://make.fun/bounty/news-image-20261125?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261125)
 
-The Daily Atlas is an original, illustrated roundup of 44 sourced stories across eight regions: 13 illustrated features and 31 numbered briefs. Its lead scenes cover the US tariff proposal, the Asian chip sell-off, and Pakistan's Shenzhou-24 milestone. A UTC reporting timeline, numbered world map, source credits, and date check connect the day's stories.
+The Daily Atlas is an original, illustrated roundup of 44 sourced stories across eight regions: 13 illustrated features and 31 numbered briefs. Every feature combines a headline, factual explanation, and source. Its lead scenes cover the US tariff proposal, the Asian chip sell-off, and Pakistan's Shenzhou-24 milestone; secondary features include Australia's online-safety legislation. A UTC reporting timeline, numbered world map, source credits, and date check connect the day's stories.
 
 ## Run it
 

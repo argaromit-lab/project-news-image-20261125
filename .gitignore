@@ -1,2 +1,4 @@
 .makefun-kit/
+.env
+.env.*
 out/

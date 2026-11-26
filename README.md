@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261125/argaromit-lab/project-news-image-20261125/rank.svg)](https://make.fun/bounty/news-image-20261125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261125)
 [![reward](https://make.fun/badge/news-image-20261125/argaromit-lab/project-news-image-20261125/reward.svg)](https://make.fun/bounty/news-image-20261125?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261125)
 
-The Daily Atlas is an original, illustrated roundup of 41 sourced stories across eight regions. Its lead scenes cover the US tariff proposal, the Asian chip sell-off, and Pakistan's Shenzhou-24 milestone, followed by attributed briefs and a date check.
+The Daily Atlas is an original, illustrated roundup of 44 sourced stories across eight regions: 13 illustrated features and 31 numbered briefs. Its lead scenes cover the US tariff proposal, the Asian chip sell-off, and Pakistan's Shenzhou-24 milestone. A UTC reporting timeline, numbered world map, source credits, and date check connect the day's stories.
 
 ## Run it
 
@@ -16,7 +16,7 @@ MAKEFUN_OUTPUT_DIR=out node main.ts
 
 ## Art and reporting
 
-`artwork.svg` is the original vector master used to render `entry.png`. Illustrations are drawn in the master; no photographs, logos or competitor artwork are included. Sources are credited beside stories in the image. The reporting cut is Wednesday 25 November 2026; the date-check panel calls out the mine-rescue update and excludes adjacent-day events.
+`artwork.svg` is the original vector master used to render `entry.png`. Illustrations are drawn in the master; no photographs, logos or competitor artwork are included. Sources are credited beside stories in the image, with explicit labels for forecasts and unverified claims. The reporting cut is Wednesday 25 November 2026; the date-check panel calls out the mine-rescue update and excludes adjacent-day events. The map uses approximate geographic anchors with leaders to displaced number labels; worldwide and space briefs have their own strip. The PNG is downsampled from a 2048-pixel Chromium master to 1024 × 1024 pixels.
 
 ## License
 
